@@ -1,0 +1,169 @@
+version: 2
+
+models:
+  - name: Borough
+    columns:
+      - name: borough_code
+        data_tests:
+          - unique
+          - not_null
+
+  - name: Census_Tract
+    columns:
+      - name: fips_geo_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Community_District
+    columns:
+      - name: cd_geo_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Crime_Incident
+    columns:
+      - name: cmplnt_num
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+      - name: station_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Transit_Station')
+                field: station_id
+
+  - name: Council_District
+    columns:
+      - name: district_geo_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Demographic
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - geo_id
+              - geo_type
+              - metric_code
+    columns:
+      - name: geo_id
+      - name: geo_type
+      - name: metric_code
+
+  - name: Neighborhood_Tabulation_Area
+    columns:
+      - name: nta_geo_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Property_Lot
+    columns:
+      - name: bbl
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+      - name: bct2020
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Census_Tract')
+                field: bct2020
+      - name: council_district
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Council_District')
+                field: district_geo_id
+
+  - name: Service_Request
+    columns:
+      - name: unique_key
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+      - name: park_borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+      - name: taxi_company_borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Traffic_Snapshot
+    columns:
+      - name: traffic_volume_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code
+
+  - name: Transit_Station
+    columns:
+      - name: station_id
+        data_tests:
+          - unique
+          - not_null
+      - name: borough_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('Borough')
+                field: borough_code

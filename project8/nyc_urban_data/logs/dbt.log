@@ -1,0 +1,3579 @@
+[0m14:49:41.129817 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c856c6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c7d4cf50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c77e7ed0>]}
+
+
+============================== 14:49:41.134312 | 83e52a63-6f57-4299-b092-1312d2be9682 ==============================
+[0m14:49:41.134312 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m14:49:41.134987 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run', 'debug': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'no_print': 'None', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'printer_width': '80', 'log_format': 'default', 'log_cache_events': 'False', 'empty': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'quiet': 'False', 'profiles_dir': '/home/yahyak/.dbt', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True'}
+[0m14:49:43.787538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c8338640>]}
+[0m14:49:43.868378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9937edae0>]}
+[0m14:49:43.869263 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m14:49:44.026290 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m14:49:44.027152 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m14:49:44.027621 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa99377ed50>]}
+[0m14:49:45.565946 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c7867e30>]}
+[0m14:49:45.648171 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m14:49:45.650300 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m14:49:45.670449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9935ff930>]}
+[0m14:49:45.671101 [info ] [MainThread]: Found 2 models, 4 data tests, 512 macros
+[0m14:49:45.671553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa99310b380>]}
+[0m14:49:45.673682 [info ] [MainThread]: 
+[0m14:49:45.674166 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:49:45.674586 [info ] [MainThread]: 
+[0m14:49:45.675187 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m14:49:45.680317 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse'
+[0m14:49:45.681146 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:49:46.121252 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_risyalakehouse, now create_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m14:49:46.122481 [debug] [ThreadPool]: Creating schema "database: "risyalakehouse"
+schema: "dbt_nyc_urban_data_stg"
+"
+[0m14:49:46.135494 [debug] [ThreadPool]: On create_risyalakehouse_dbt_nyc_urban_data_stg: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "connection_name": "create_risyalakehouse_dbt_nyc_urban_data_stg"} */
+create schema if not exists `risyalakehouse`.`dbt_nyc_urban_data_stg`
+  
+[0m14:49:46.136089 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:49:46.730406 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:US:b65fd046-3d66-4ee9-80d3-0f80abe38ab3&page=queryresults
+[0m14:49:47.506599 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_risyalakehouse_dbt_nyc_urban_data_stg, now list_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m14:49:47.507347 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:49:47.857911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9930e28d0>]}
+[0m14:49:47.859189 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:49:47.868965 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.my_first_dbt_model
+[0m14:49:47.869927 [info ] [Thread-1 (]: 1 of 2 START sql table model dbt_nyc_urban_data_stg.my_first_dbt_model ......... [RUN]
+[0m14:49:47.870659 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now model.nyc_urban_data.my_first_dbt_model)
+[0m14:49:47.871238 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.my_first_dbt_model
+[0m14:49:47.880395 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.my_first_dbt_model"
+[0m14:49:47.881336 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.my_first_dbt_model
+[0m14:49:47.935880 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.my_first_dbt_model"
+[0m14:49:47.936894 [debug] [Thread-1 (]: On model.nyc_urban_data.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.my_first_dbt_model"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`my_first_dbt_model`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    );
+  
+[0m14:49:47.937485 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:48.675419 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:US:7c85b68b-265f-4909-8907-9ef9ed5b6215&page=queryresults
+[0m14:49:50.543233 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9917a1440>]}
+[0m14:49:50.544237 [info ] [Thread-1 (]: 1 of 2 OK created sql table model dbt_nyc_urban_data_stg.my_first_dbt_model .... [[32mCREATE TABLE (2.0 rows, 0 processed)[0m in 2.67s]
+[0m14:49:50.545049 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.my_first_dbt_model
+[0m14:49:50.546424 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.my_second_dbt_model
+[0m14:49:50.547171 [info ] [Thread-1 (]: 2 of 2 START sql view model dbt_nyc_urban_data_stg.my_second_dbt_model ......... [RUN]
+[0m14:49:50.547786 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.my_first_dbt_model, now model.nyc_urban_data.my_second_dbt_model)
+[0m14:49:50.548285 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.my_second_dbt_model
+[0m14:49:50.552109 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.my_second_dbt_model"
+[0m14:49:50.553005 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.my_second_dbt_model
+[0m14:49:50.585513 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.my_second_dbt_model"
+[0m14:49:50.586527 [debug] [Thread-1 (]: On model.nyc_urban_data.my_second_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.my_second_dbt_model"} */
+
+
+  create or replace view `risyalakehouse`.`dbt_nyc_urban_data_stg`.`my_second_dbt_model`
+  OPTIONS()
+  as -- Use the `ref` function to select from other models
+
+select *
+from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`my_first_dbt_model`
+where id = 1;
+
+
+[0m14:49:50.587144 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:51.541967 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:US:246e8c29-a44b-401a-88b7-bf315d12a54f&page=queryresults
+[0m14:49:51.958607 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '83e52a63-6f57-4299-b092-1312d2be9682', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9935f5950>]}
+[0m14:49:51.959851 [info ] [Thread-1 (]: 2 of 2 OK created sql view model dbt_nyc_urban_data_stg.my_second_dbt_model .... [[32mCREATE VIEW (0 processed)[0m in 1.41s]
+[0m14:49:51.960816 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.my_second_dbt_model
+[0m14:49:51.962853 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:49:51.965049 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:49:51.965580 [debug] [MainThread]: Connection 'model.nyc_urban_data.my_second_dbt_model' was properly closed.
+[0m14:49:51.966057 [info ] [MainThread]: 
+[0m14:49:51.966593 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 6.29 seconds (6.29s).
+[0m14:49:51.967743 [debug] [MainThread]: Command end result
+[0m14:49:52.006421 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m14:49:52.008993 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m14:49:52.017342 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m14:49:52.017890 [info ] [MainThread]: 
+[0m14:49:52.018477 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:49:52.018933 [info ] [MainThread]: 
+[0m14:49:52.019409 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m14:49:52.020663 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 10.960756, "process_in_blocks": "1288", "process_kernel_time": 0.41778, "process_mem_max_rss": "394028", "process_out_blocks": "3200", "process_user_time": 7.585229}
+[0m14:49:52.021393 [debug] [MainThread]: Command `dbt run` succeeded at 14:49:52.021249 after 10.96 seconds
+[0m14:49:52.021936 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c84ba850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c84b9450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa9c78270e0>]}
+[0m14:49:52.022518 [debug] [MainThread]: Flushing usage events
+[0m14:49:52.231061 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:13:10.743559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdcbb6746e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdcbae60f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdcba8efed0>]}
+
+
+============================== 15:13:10.748776 | ac254a55-aa0b-4b90-a274-1b8daed99c46 ==============================
+[0m15:13:10.748776 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:13:10.749653 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/home/yahyak/.dbt', 'printer_width': '80', 'fail_fast': 'False', 'version_check': 'True', 'write_json': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'debug': 'False', 'static_parser': 'True', 'cache_selected_only': 'False', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'introspect': 'True', 'empty': 'False', 'use_colors': 'True', 'log_cache_events': 'False', 'target_path': 'None', 'invocation_command': 'dbt run', 'no_print': 'None'}
+[0m15:13:13.287274 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdcbb444640>]}
+[0m15:13:13.366928 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc86701ae0>]}
+[0m15:13:13.367824 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m15:13:13.512395 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m15:13:13.613110 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m15:13:13.613709 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m15:13:13.614121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc86893850>]}
+[0m15:13:15.293793 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.nyc_urban_data.mrt
+- models.nyc_urban_data.int
+[0m15:13:15.308147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc862a8f50>]}
+[0m15:13:15.404423 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:13:15.407626 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:13:15.426418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc867b3770>]}
+[0m15:13:15.427120 [info ] [MainThread]: Found 6 models, 6 data tests, 6 sources, 513 macros
+[0m15:13:15.427599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc862eb2b0>]}
+[0m15:13:15.430132 [info ] [MainThread]: 
+[0m15:13:15.430676 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:13:15.431060 [info ] [MainThread]: 
+[0m15:13:15.431652 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m15:13:15.437067 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse'
+[0m15:13:15.438115 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:13:16.095760 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_risyalakehouse, now list_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m15:13:16.096748 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:13:16.719058 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc860744d0>]}
+[0m15:13:16.720096 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:13:16.726201 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.311_service_requests
+[0m15:13:16.727274 [info ] [Thread-1 (]: 1 of 6 START sql table model dbt_nyc_urban_data_stg.311_service_requests ....... [RUN]
+[0m15:13:16.728111 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now model.nyc_urban_data.311_service_requests)
+[0m15:13:16.728837 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.311_service_requests
+[0m15:13:16.742719 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.311_service_requests"
+[0m15:13:16.744591 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.311_service_requests
+[0m15:13:16.811333 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.311_service_requests"
+[0m15:13:16.812425 [debug] [Thread-1 (]: On model.nyc_urban_data.311_service_requests: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.311_service_requests"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`311_service_requests`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_311_service_requests as (
+  select
+    unique_key,
+    created_date,
+    closed_date,
+    agency,
+    agency_name,
+    complaint_type,
+    descriptor,
+    location_type,
+    incident_zip,
+    incident_address,
+    street_name,
+    cross_street_1,
+    cross_street_2,
+    intersection_street_1,
+    intersection_street_2,
+    address_type,
+    city,
+    landmark,
+    facility_type,
+    status,
+    due_date,
+    resolution_description,
+    resolution_action_updated_date,
+    community_board,
+    bbl,
+    borough,
+    x_coordinate_state_plane,
+    y_coordinate_state_plane,
+    open_data_channel_type,
+    park_facility_name,
+    park_borough,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.latitude') AS FLOAT64) as request_latitude,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.longitude') AS FLOAT64) as request_longitude,
+    bridge_highway_name,
+    bridge_highway_segment,
+    taxi_pick_up_location,
+    taxi_company_borough,
+    bridge_highway_direction,
+    road_ramp,
+    --removed computed regions, unnecessary data
+    `vehicle_type`,
+     action_required,
+    urgency_level,
+    transit_impact_category,
+    county,
+    _data_source,
+    _load_time
+
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`311_service_requests`
+    )
+    select * from stg_311_service_requests
+    );
+  
+[0m15:13:16.813070 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:17.325918 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:3f9ae417-28e1-4d5d-8cb7-614ed4ca5a9c&page=queryresults
+[0m15:13:17.327492 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:3f9ae417-28e1-4d5d-8cb7-614ed4ca5a9c&page=queryresults
+[0m15:13:17.345076 [debug] [Thread-1 (]: Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:13:17.348283 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc84830310>]}
+[0m15:13:17.349503 [error] [Thread-1 (]: 1 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.311_service_requests  [[31mERROR[0m in 0.62s]
+[0m15:13:17.350470 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.311_service_requests
+[0m15:13:17.351150 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.demographics
+[0m15:13:17.352453 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.311_service_requests' to be skipped because of status 'error'.  Reason: Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql.
+[0m15:13:17.353506 [info ] [Thread-1 (]: 2 of 6 START sql table model dbt_nyc_urban_data_stg.demographics ............... [RUN]
+[0m15:13:17.355602 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.311_service_requests, now model.nyc_urban_data.demographics)
+[0m15:13:17.356281 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.demographics
+[0m15:13:17.362480 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.demographics"
+[0m15:13:17.363713 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.demographics
+[0m15:13:17.369822 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.demographics"
+[0m15:13:17.371336 [debug] [Thread-1 (]: On model.nyc_urban_data.demographics: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.demographics"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`demographics`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_demographics as (
+    select
+    `Orig Order` as orig_order,
+    GeoType as geo_type,
+    Borough as borough,
+    GeoID as geo_id,
+    BCT2020 as bct2020,
+    GeoName as geo_name,
+    CDType as cd_type,
+    NTAType as nta_type,
+    safe_cast(Pop as float64) as pop,
+    safe_cast(PopP as float64) as pop_p,
+    HMex,
+    HMexP,
+    HCA,
+    HCAP,
+    HCACstRcn,
+    HCACstRcnP,
+    HCAGutmln,
+    HCAGutmlnP,
+    HCAHndrn,
+    HCAHndrnP,
+    HCANcrgn,
+    HCANcrgnP,
+    HCAPnmn,
+    HCAPnmnP,
+    HCASlvdrn,
+    HCASlvdrnP,
+    HSA,
+    HSAP,
+    HSAArgntn,
+    HSAArgntnP,
+    HSABlvn,
+    HSABlvnP,
+    HSAChln,
+    HSAChlnP,
+    HSAClmbn,
+    HSAClmbnP,
+    HSAEcudrn,
+    HSAEcudrnP,
+    HSAPrguyn,
+    HSAPrguynP,
+    HSAPrvn,
+    HSAPrvnP,
+    HSAUrgyn,
+    HSAUrgynP,
+    HSAVnzuln,
+    HSAVnzulnP,
+    HCH,
+    HCHP,
+    HCHCuban,
+    HCHCubanP,
+    HCHDmncn,
+    HCHDmncnP,
+    HCHPrtRcn,
+    HCHPrtRcnP,
+    HOth,
+    HOthP,
+    HOthSpnrd,
+    HOthSpnrdP,
+    HOthSpnsh,
+    HOthSpnshP,
+    HOthSpnAm,
+    HOthSpnAmP,
+    HOthGrfna,
+    HOthGrfnaP,
+    WEur,
+    WEurP,
+    WEurAlbn,
+    WEurAlbnP,
+    WEurArmn,
+    WEurArmnP,
+    WEurAstrn,
+    WEurAstrnP,
+    WEurAzrbjn,
+    WEurAzrbjnP,
+    WEurBlrsn,
+    WEurBlrsnP,
+    WEurBlgn,
+    WEurBlgnP,
+    WEurBsHrz,
+    WEurBsHrzP,
+    WEurBrtsh,
+    WEurBrtshP,
+    WEurBlgrn,
+    WEurBlgrnP,
+    WEurCrtn,
+    WEurCrtnP,
+    WEurCyprt,
+    WEurCyprtP,
+    WEurCzch,
+    WEurCzchP,
+    WEurDnsh,
+    WEurDnshP,
+    WEurDtch,
+    WEurDtchP,
+    WEurEnglsh,
+    WEurEnglshP,
+    WEurEstn,
+    WEurEstnP,
+    WEurFnnsh,
+    WEurFnnshP,
+    WEurFrnch,
+    WEurFrnchP,
+    WEurGrgn,
+    WEurGrgnP,
+    WEurGrmn,
+    WEurGrmnP,
+    WEurGrk,
+    WEurGrkP,
+    WEurHngrn,
+    WEurHngrnP,
+    WEurIrsh,
+    WEurIrshP,
+    WEurItln,
+    WEurItlnP,
+    WEurKsvn,
+    WEurKsvnP,
+    WEurLtvn,
+    WEurLtvnP,
+    WEurLthn,
+    WEurLthnP,
+    WEurMcdn,
+    WEurMcdnP,
+    WEurMlts,
+    WEurMltsP,
+    WEurMldvn,
+    WEurMldvnP,
+    WEurMntgrn,
+    WEurMntgrnP,
+    WEurNrwgn,
+    WEurNrwgnP,
+    WEurPlsh,
+    WEurPlshP,
+    WEurPrtgs,
+    WEurPrtgsP,
+    WEurRmn,
+    WEurRmnP,
+    WEurRsn,
+    WEurRsnP,
+    WEurScndvn,
+    WEurScndvnP,
+    WEurStIrsh,
+    WEurStIrshP,
+    WEurSctsh,
+    WEurSctshP,
+    WEurSrbn,
+    WEurSrbnP,
+    WEurSlvc,
+    WEurSlvcP,
+    WEurSlvk,
+    WEurSlvkP,
+    WEurSlvn,
+    WEurSlvnP,
+    WEurSwdsh,
+    WEurSwdshP,
+    WEurSwiss,
+    WEurSwissP,
+    WEurTrksh,
+    WEurTrkshP,
+    WEurUrkrn,
+    WEurUrkrnP,
+    WEurWlsh,
+    WEurWlshP,
+    WMENA,
+    WMENAP,
+    WMENAAlgrn,
+    WMENAAlgrnP,
+    WMENAArab,
+    WMENAArabP,
+    WMENAEgptn,
+    WMENAEgptnP,
+    WMENAIrn,
+    WMENAIrnP,
+    WMENAIrq,
+    WMENAIrqP,
+    WMENAIsrl,
+    WMENAIsrlP,
+    WMENAJrdn,
+    WMENAJrdnP,
+    WMENALbns,
+    WMENALbnsP,
+    WMENAMrcn,
+    WMENAMrcnP,
+    WMENAPlstn,
+    WMENAPlstnP,
+    WMENASyrn,
+    WMENASyrnP,
+    WMENATnsn,
+    WMENATnsnP,
+    WMENAYmn,
+    WMENAYmnP,
+    WOth,
+    WOthP,
+    WOthAstrln,
+    WOthAstrlnP,
+    WOthCndn,
+    WOthCndnP,
+    WOthFrCndn,
+    WOthFrCndnP,
+    WOthNZlndr,
+    WOthNZlndrP,
+    BAfrAm,
+    BAfrAmP,
+    BSSAf,
+    BSSAfP,
+    BSSAfBrknb,
+    BSSAfBrknbP,
+    BSSAfCmrn,
+    BSSAfCmrnP,
+    BSSAfCngls,
+    BSSAfCnglsP,
+    BSSAfEthpn,
+    BSSAfEthpnP,
+    BSSAfGmbn,
+    BSSAfGmbnP,
+    BSSAfGhn,
+    BSSAfGhnP,
+    BSSAfGnn,
+    BSSAfGnnP,
+    BSSAfIvrn,
+    BSSAfIvrnP,
+    BSSAfKnyn,
+    BSSAfKnynP,
+    BSSAfLbrn,
+    BSSAfLbrnP,
+    BSSAfMln,
+    BSSAfMlnP,
+    BSSAfNgrn,
+    BSSAfNgrnP,
+    BSSAfSngls,
+    BSSAfSnglsP,
+    BSSAfSrLn,
+    BSSAfSrLnP,
+    BSSAfSAfr,
+    BSSAfSAfrP,
+    BSSAfSdns,
+    BSSAfSdnsP,
+    BSSAfTgls,
+    BSSAfTglsP,
+    BCrb,
+    BCrbP,
+    BCrbAntBrb,
+    BCrbAntBrbP,
+    BCrbBhmn,
+    BCrbBhmnP,
+    BCrbBrbdn,
+    BCrbBrbdnP,
+    BCrbDmncIs,
+    BCrbDmncIsP,
+    BCrbGrndn,
+    BCrbGrndnP,
+    BCrbHtn,
+    BCrbHtnP,
+    BCrbJmcn,
+    BCrbJmcnP,
+    BCrbKtnNev,
+    BCrbKtnNevP,
+    BCrbStLuc,
+    BCrbStLucP,
+    BCrbTrTob,
+    BCrbTrTobP,
+    BCrbUSVgIs,
+    BCrbUSVgIsP,
+    BCrbVncntn,
+    BCrbVncntnP,
+    BCrbWind,
+    BCrbWindP,
+    BOth,
+    BOthP,
+    AIANAlkNtv,
+    AIANAlkNtvP,
+    AIANAIn,
+    AIANAInP,
+    AIANAInBfT,
+    AIANAInBfTP,
+    AIANAInChr,
+    AIANAInChrP,
+    AIANCnAmIn,
+    AIANCnAmInP,
+    AIANMxIn,
+    AIANMxInP,
+    AIANMxInAz,
+    AIANMxInAzP,
+    AIANSAI,
+    AIANSAIP,
+    AIANSAIEcI,
+    AIANSAIEcIP,
+    AIANSAIGy,
+    AIANSAIGyP,
+    AIANSAIInc,
+    AIANSAIIncP,
+    AIANCrb,
+    AIANCrbP,
+    AIANCrbTno,
+    AIANCrbTnoP,
+    AIANMsIn,
+    AIANMsInP,
+    AIANMsInMy,
+    AIANMsInMyP,
+    AEA,
+    AEAP,
+    AEAChnsNoT,
+    AEAChnsNoTP,
+    AEAJpns,
+    AEAJpnsP,
+    AEAKrn,
+    AEAKrnP,
+    AEATwns,
+    AEATwnsP,
+    ACA,
+    ACAP,
+    ACAAfghan,
+    ACAAfghanP,
+    ACAKazakh,
+    ACAKazakhP,
+    ACAKyrgyz,
+    ACAKyrgyzP,
+    ACATajik,
+    ACATajikP,
+    ACAUzbek,
+    ACAUzbekP,
+    ASA,
+    ASAP,
+    ASAAsnInd,
+    ASAAsnIndP,
+    ASABngldsh,
+    ASABngldshP,
+    ASANpls,
+    ASANplsP,
+    ASAPkstn,
+    ASAPkstnP,
+    ASASikh,
+    ASASikhP,
+    ASASrLnkn,
+    ASASrLnknP,
+    ASEA,
+    ASEAP,
+    ASEABrms,
+    ASEABrmsP,
+    ASEACmbdn,
+    ASEACmbdnP,
+    ASEAFlpn,
+    ASEAFlpnP,
+    ASEAIndnsn,
+    ASEAIndnsnP,
+    ASEAMlysn,
+    ASEAMlysnP,
+    ASEASngprn,
+    ASEASngprnP,
+    ASEAThai,
+    ASEAThaiP,
+    ASEAVtnms,
+    ASEAVtnmsP,
+    AOth,
+    AOthP,
+    NHPIPly,
+    NHPIPlyP,
+    NHPIPlyNH,
+    NHPIPlyNHP,
+    NHPIPlySmn,
+    NHPIPlySmnP,
+    NHPIMc,
+    NHPIMcP,
+    NHPIMcChmr,
+    NHPIMcChmrP,
+    SORBlzn,
+    SORBlznP,
+    SORBrzln,
+    SORBrzlnP,
+    SORGuyans,
+    SORGuyansP,
+    _data_source,
+    _load_time
+
+from `risyalakehouse`.`nyc_urban_data_raw`.`demographics`
+    )
+    select * from stg_demographics
+    );
+  
+[0m15:13:17.372466 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:17.812090 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:6d87ab41-c2a9-47ba-80a6-aef0fed42bb3&page=queryresults
+[0m15:13:17.814133 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:6d87ab41-c2a9-47ba-80a6-aef0fed42bb3&page=queryresults
+[0m15:13:17.823373 [debug] [Thread-1 (]: Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql
+[0m15:13:17.824284 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc866999f0>]}
+[0m15:13:17.825364 [error] [Thread-1 (]: 2 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.demographics ...... [[31mERROR[0m in 0.47s]
+[0m15:13:17.826228 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.demographics
+[0m15:13:17.826882 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.land_use
+[0m15:13:17.827796 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.demographics' to be skipped because of status 'error'.  Reason: Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql.
+[0m15:13:17.828846 [info ] [Thread-1 (]: 3 of 6 START sql table model dbt_nyc_urban_data_stg.land_use ................... [RUN]
+[0m15:13:17.829990 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.demographics, now model.nyc_urban_data.land_use)
+[0m15:13:17.830777 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.land_use
+[0m15:13:17.836540 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.land_use"
+[0m15:13:17.837588 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.land_use
+[0m15:13:17.841013 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.land_use"
+[0m15:13:17.842138 [debug] [Thread-1 (]: On model.nyc_urban_data.land_use: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.land_use"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`land_use`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_land_use as (
+  select
+    borough,
+    `Tax block` as tax_block,
+    `Tax lot` as tax_lot,
+    safe_cast(`community board` as int64) as community_board,
+    safe_cast(`census tract 2010` as int64) as census_tract_2010,
+    safe_cast(cb2010 as int64) as cb2010,
+    safe_cast(schooldist as int64) as schooldist,
+    safe_cast(`council district` as int64) as council_district,
+    safe_cast(postcode as int64) as zipcode,
+    firecomp,
+    safe_cast(policeprct as int64) as policeprct,
+    safe_cast(healtharea as int64) as healtharea,
+    safe_cast(sanitboro as int64) as sanitboro,
+    sanitsub,
+    address,
+    zonedist1,
+    zonedist2,
+    zonedist3,
+    zonedist4,
+    overlay1,
+    overlay2,
+    spdist1,
+    spdist2,
+    --remove spdist3, all null
+    ltdheight,
+    splitzone,
+    bldgclass,
+    safe_cast(landuse as int64) as landuse,
+    safe_cast(easements as int64) as easements,
+    ownertype,
+    -- replace 'UNAVAILABLE OWNER' with null
+    case ownername when 'UNAVAILABLE OWNER' then null else ownername end as ownername,
+    safe_cast(lotarea as int64) as lotarea,
+    safe_cast(bldgarea as int64) as bldgarea,
+    safe_cast(comarea as int64) as comarea,
+    safe_cast(resarea as int64) as resarea,
+    safe_cast(officearea as int64) as officearea,
+    safe_cast(retailarea as int64) as retailarea,
+    safe_cast(garagearea as int64) as garagearea,
+    safe_cast(strgearea as int64) as strgearea,
+    safe_cast(factryarea as int64) as factryarea,
+    safe_cast(otherarea as int64) as otherarea,
+    safe_cast(areasource as int64) as areasource,
+    safe_cast(numbldgs as int64) as numbldgs,
+    numfloors,
+    safe_cast(unitsres as int64) as unitsres,
+    safe_cast(unitstotal as int64) as unitstotal,
+    lotfront,
+    lotdepth,
+    bldgfront,
+    bldgdepth,
+    ext,
+    safe_cast(proxcode as int64) as proxcode,
+    irrlotcode,
+    safe_cast(lottype as int64) as lottype,
+    safe_cast(bsmtcode as int64) as bsmtcode,
+    safe_cast(assessland as int64) as assessland,
+    safe_cast(assesstot as int64) as assesstot,
+    safe_cast(exempttot as int64) as exempttot,
+    safe_cast(yearbuilt as int64) as yearbuilt,
+    safe_cast(yearalter1 as int64) as yearalter1,
+    safe_cast(yearalter2 as int64) as yearalter2,
+    histdist,
+    landmark,
+    builtfar,
+    residfar,
+    commfar,
+    facilfar,
+    borocode,
+    BBL as bbl,
+    safe_cast(condono as int64) as condono,
+    --remove tract2010
+    xcoord,
+    ycoord,
+    latitude,
+    longitude,
+    zonemap,
+    zmcode,
+    sanborn,
+    safe_cast(taxmap as int64) as taxmap,
+    edesignum,
+    safe_cast(appbbl as int64) as appbbl,
+    safe_cast(appdate as DATE format 'MM/DD/YYYY') as app_date,
+    plutomapid,
+    version,
+    safe_cast(sanitdistrict as int64) as sanitdistrict,
+    safe_cast(healthcenterdistrict as int64) as healthcenterdistrict,
+    safe_cast(firm07_flag as int64) as firm07_flag,
+    safe_cast(pfirm15_flag as int64) as pfirm15_flag,
+    --remove rpaddate
+    --remove dcasdate
+    --remove zoningdate
+    --remove landmkdate
+    --remove basempdate
+    --remove masdate
+    --remove polidate
+    --remove edesignate
+    --remove geom
+    --remove dcpedited
+    --remove notes
+    safe_cast(bct2020 as int64) as bct2020,
+    safe_cast(bctcb2020 as int64) as bctcb2020,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`land_use`
+    )
+    select * from stg_land_use
+    );
+  
+[0m15:13:17.843059 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:18.221554 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:6d4f4c03-53e6-4445-85f1-67f703c08f2f&page=queryresults
+[0m15:13:18.223450 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:6d4f4c03-53e6-4445-85f1-67f703c08f2f&page=queryresults
+[0m15:13:18.232917 [debug] [Thread-1 (]: Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql
+[0m15:13:18.233858 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc848ad4d0>]}
+[0m15:13:18.234906 [error] [Thread-1 (]: 3 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.land_use .......... [[31mERROR[0m in 0.40s]
+[0m15:13:18.235810 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.land_use
+[0m15:13:18.236499 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:13:18.237407 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.land_use' to be skipped because of status 'error'.  Reason: Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql.
+[0m15:13:18.238377 [info ] [Thread-1 (]: 4 of 6 START sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic ... [RUN]
+[0m15:13:18.239899 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.land_use, now model.nyc_urban_data.nypd_complaints_historic)
+[0m15:13:18.240911 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.nypd_complaints_historic
+[0m15:13:18.247005 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:13:18.248112 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.nypd_complaints_historic
+[0m15:13:18.251687 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:13:18.252659 [debug] [Thread-1 (]: On model.nyc_urban_data.nypd_complaints_historic: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.nypd_complaints_historic"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`nypd_complaints_historic`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_nypd_complaints_historic as (
+  select
+  cmplnt_num,
+  cmplnt_fr_dt,
+  safe_cast(cmplnt_fr_tm as TIME) as cmplnt_fr_tm,
+  cmplnt_to_dt,
+  safe_cast(cmplnt_to_tm as TIME) as cmplnt_to_tm,
+  addr_pct_cd,
+  rpt_dt,
+  ky_cd,
+  ofns_desc,
+  pd_cd,
+  pd_desc,
+  crm_atpt_cptd_cd,
+  law_cat_cd,
+  boro_nm as borough,
+  loc_of_occur_desc,
+  prem_typ_desc,
+  juris_desc,
+  jurisdiction_code,
+  parks_nm,
+  hadevelopt,
+  x_coord_cd,
+  y_coord_cd,
+  case susp_age_group when 'UNKNOWN' then null else susp_age_group end as susp_age_group,
+  susp_race,
+  susp_sex,
+  latitude,
+  longitude,
+  lat_lon,
+  patrol_boro as patrol_borough,
+  station_name,
+  case vic_age_group when 'UNKNOWN' then null else vic_age_group end as vic_age_group,
+  vic_race,
+  vic_sex,
+  --removing computed region fields, unnecessary
+  housing_psa,
+  transit_district,
+  served_lines,
+  _data_source,
+  _load_time
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`nypd_complaints_historic`
+    )
+    select * from stg_nypd_complaints_historic
+    );
+  
+[0m15:13:18.253404 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:18.735451 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:0fc251ce-fb26-431f-9da9-283e91095f22&page=queryresults
+[0m15:13:18.736995 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:0fc251ce-fb26-431f-9da9-283e91095f22&page=queryresults
+[0m15:13:18.746247 [debug] [Thread-1 (]: Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:13:18.747103 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc848ca820>]}
+[0m15:13:18.748149 [error] [Thread-1 (]: 4 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic  [[31mERROR[0m in 0.51s]
+[0m15:13:18.749039 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:13:18.749642 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.traffic_volume
+[0m15:13:18.750345 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.nypd_complaints_historic' to be skipped because of status 'error'.  Reason: Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql.
+[0m15:13:18.751105 [info ] [Thread-1 (]: 5 of 6 START sql table model dbt_nyc_urban_data_stg.traffic_volume ............. [RUN]
+[0m15:13:18.752024 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.nypd_complaints_historic, now model.nyc_urban_data.traffic_volume)
+[0m15:13:18.752807 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.traffic_volume
+[0m15:13:18.759077 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.traffic_volume"
+[0m15:13:18.760536 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.traffic_volume
+[0m15:13:18.766659 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.traffic_volume"
+[0m15:13:18.768872 [debug] [Thread-1 (]: On model.nyc_urban_data.traffic_volume: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.traffic_volume"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`traffic_volume`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_traffic_volume as (
+  select
+    requestid as request_id,
+    boro as borough,
+    yr,
+    m,
+    d,
+    hh,
+    mm,
+    vol,
+    segmentid as segment_id,
+    wktgeom,
+    street,
+    fromst,
+    tost,
+    direction,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`traffic_volume`
+    )
+    select * from stg_traffic_volume
+    );
+  
+[0m15:13:18.770297 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:19.142040 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:a955280c-c03f-49e3-85d9-a78ffd4ae5c3&page=queryresults
+[0m15:13:19.143663 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:a955280c-c03f-49e3-85d9-a78ffd4ae5c3&page=queryresults
+[0m15:13:19.153887 [debug] [Thread-1 (]: Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:13:19.154824 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc84893e30>]}
+[0m15:13:19.155935 [error] [Thread-1 (]: 5 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.traffic_volume .... [[31mERROR[0m in 0.40s]
+[0m15:13:19.156890 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.traffic_volume
+[0m15:13:19.157558 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.transit_map
+[0m15:13:19.158453 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.traffic_volume' to be skipped because of status 'error'.  Reason: Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql.
+[0m15:13:19.159561 [info ] [Thread-1 (]: 6 of 6 START sql table model dbt_nyc_urban_data_stg.transit_map ................ [RUN]
+[0m15:13:19.160915 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.traffic_volume, now model.nyc_urban_data.transit_map)
+[0m15:13:19.161784 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.transit_map
+[0m15:13:19.167041 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.transit_map"
+[0m15:13:19.167991 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.transit_map
+[0m15:13:19.171853 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.transit_map"
+[0m15:13:19.173045 [debug] [Thread-1 (]: On model.nyc_urban_data.transit_map: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.transit_map"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`transit_map`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_transit_map as (
+    select *
+    from `risyalakehouse`.`nyc_urban_data_raw`.`transit_map`
+    )
+    select * from stg_transit_map
+    );
+  
+[0m15:13:19.174080 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:13:19.550732 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:c2068367-0175-4fe0-a99d-7a8a2ad7c7b4&page=queryresults
+[0m15:13:19.552158 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:c2068367-0175-4fe0-a99d-7a8a2ad7c7b4&page=queryresults
+[0m15:13:19.561425 [debug] [Thread-1 (]: Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql
+[0m15:13:19.562279 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ac254a55-aa0b-4b90-a274-1b8daed99c46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc84893770>]}
+[0m15:13:19.563275 [error] [Thread-1 (]: 6 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.transit_map ....... [[31mERROR[0m in 0.40s]
+[0m15:13:19.564186 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.transit_map
+[0m15:13:19.565036 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.transit_map' to be skipped because of status 'error'.  Reason: Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql.
+[0m15:13:19.566919 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:13:19.569751 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:13:19.570425 [debug] [MainThread]: Connection 'model.nyc_urban_data.transit_map' was properly closed.
+[0m15:13:19.571154 [info ] [MainThread]: 
+[0m15:13:19.571844 [info ] [MainThread]: Finished running 6 table models in 0 hours 0 minutes and 4.14 seconds (4.14s).
+[0m15:13:19.574549 [debug] [MainThread]: Command end result
+[0m15:13:19.625558 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:13:19.628448 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:13:19.637062 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m15:13:19.637634 [info ] [MainThread]: 
+[0m15:13:19.638158 [info ] [MainThread]: [31mCompleted with 6 errors, 0 partial successes, and 0 warnings:[0m
+[0m15:13:19.638613 [info ] [MainThread]: 
+[0m15:13:19.639123 [error] [MainThread]: [31mFailure in model 311_service_requests (models/stg/311_service_requests.sql)[0m
+[0m15:13:19.639650 [error] [MainThread]:   Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:13:19.640038 [info ] [MainThread]: 
+[0m15:13:19.640496 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:13:19.640880 [info ] [MainThread]: 
+[0m15:13:19.641377 [error] [MainThread]: [31mFailure in model demographics (models/stg/demographics.sql)[0m
+[0m15:13:19.641852 [error] [MainThread]:   Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql
+[0m15:13:19.642216 [info ] [MainThread]: 
+[0m15:13:19.642645 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/demographics.sql
+[0m15:13:19.643005 [info ] [MainThread]: 
+[0m15:13:19.643469 [error] [MainThread]: [31mFailure in model land_use (models/stg/land_use.sql)[0m
+[0m15:13:19.643954 [error] [MainThread]:   Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql
+[0m15:13:19.644330 [info ] [MainThread]: 
+[0m15:13:19.644760 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/land_use.sql
+[0m15:13:19.645114 [info ] [MainThread]: 
+[0m15:13:19.645577 [error] [MainThread]: [31mFailure in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)[0m
+[0m15:13:19.646047 [error] [MainThread]:   Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:13:19.646456 [info ] [MainThread]: 
+[0m15:13:19.646923 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:13:19.647540 [info ] [MainThread]: 
+[0m15:13:19.648427 [error] [MainThread]: [31mFailure in model traffic_volume (models/stg/traffic_volume.sql)[0m
+[0m15:13:19.649246 [error] [MainThread]:   Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:13:19.649929 [info ] [MainThread]: 
+[0m15:13:19.650715 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:13:19.651352 [info ] [MainThread]: 
+[0m15:13:19.652182 [error] [MainThread]: [31mFailure in model transit_map (models/stg/transit_map.sql)[0m
+[0m15:13:19.653133 [error] [MainThread]:   Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql
+[0m15:13:19.653836 [info ] [MainThread]: 
+[0m15:13:19.654586 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/transit_map.sql
+[0m15:13:19.655354 [info ] [MainThread]: 
+[0m15:13:19.656204 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=6 SKIP=0 NO-OP=0 TOTAL=6
+[0m15:13:19.658165 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 8.982893, "process_in_blocks": "184", "process_kernel_time": 0.368771, "process_mem_max_rss": "390920", "process_out_blocks": "3688", "process_user_time": 8.098309}
+[0m15:13:19.659289 [debug] [MainThread]: Command `dbt run` failed at 15:13:19.659044 after 8.98 seconds
+[0m15:13:19.660267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc849a9cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc84892990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fdc84893710>]}
+[0m15:13:19.661398 [debug] [MainThread]: Flushing usage events
+[0m15:13:19.944579 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:22:39.708017 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2599d5c6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2599544f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2598fd7ed0>]}
+
+
+============================== 15:22:39.714137 | 2447ce8b-c8c9-4327-9430-412337966cf0 ==============================
+[0m15:22:39.714137 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:22:39.714883 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'partial_parse': 'True', 'version_check': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'empty': 'False', 'introspect': 'True', 'log_cache_events': 'False', 'static_parser': 'True', 'debug': 'False', 'printer_width': '80', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'warn_error': 'None', 'use_colors': 'True', 'profiles_dir': '/home/yahyak/.dbt', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'target_path': 'None', 'write_json': 'True', 'log_format': 'default', 'invocation_command': 'dbt run'}
+[0m15:22:42.781607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2599d24640>]}
+[0m15:22:42.862858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2564fd5ae0>]}
+[0m15:22:42.863748 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m15:22:43.011997 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m15:22:43.133346 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:22:43.133877 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:22:43.140501 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.nyc_urban_data.mrt
+- models.nyc_urban_data.int
+[0m15:22:43.185832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2564bda250>]}
+[0m15:22:43.291367 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:22:43.293777 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:22:43.314015 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25996bc9b0>]}
+[0m15:22:43.314798 [info ] [MainThread]: Found 6 models, 6 data tests, 6 sources, 513 macros
+[0m15:22:43.315301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2564de4130>]}
+[0m15:22:43.318290 [info ] [MainThread]: 
+[0m15:22:43.318887 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:22:43.319307 [info ] [MainThread]: 
+[0m15:22:43.320197 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m15:22:43.327173 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse'
+[0m15:22:43.328322 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:22:43.749042 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_risyalakehouse, now list_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m15:22:43.750891 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:22:44.145501 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f256482d4a0>]}
+[0m15:22:44.146738 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:22:44.155435 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.311_service_requests
+[0m15:22:44.157539 [info ] [Thread-1 (]: 1 of 6 START sql table model dbt_nyc_urban_data_stg.311_service_requests ....... [RUN]
+[0m15:22:44.159295 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now model.nyc_urban_data.311_service_requests)
+[0m15:22:44.160748 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.311_service_requests
+[0m15:22:44.187367 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.311_service_requests"
+[0m15:22:44.189797 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.311_service_requests
+[0m15:22:44.263127 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.311_service_requests"
+[0m15:22:44.265365 [debug] [Thread-1 (]: On model.nyc_urban_data.311_service_requests: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.311_service_requests"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`311_service_requests`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_311_service_requests as (
+  select
+    unique_key,
+    created_date,
+    closed_date,
+    agency,
+    agency_name,
+    complaint_type,
+    descriptor,
+    location_type,
+    incident_zip,
+    incident_address,
+    street_name,
+    cross_street_1,
+    cross_street_2,
+    intersection_street_1,
+    intersection_street_2,
+    address_type,
+    city,
+    landmark,
+    facility_type,
+    status,
+    due_date,
+    resolution_description,
+    resolution_action_updated_date,
+    community_board,
+    bbl,
+    borough,
+    x_coordinate_state_plane,
+    y_coordinate_state_plane,
+    open_data_channel_type,
+    park_facility_name,
+    park_borough,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.latitude') AS FLOAT64) as request_latitude,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.longitude') AS FLOAT64) as request_longitude,
+    bridge_highway_name,
+    bridge_highway_segment,
+    taxi_pick_up_location,
+    taxi_company_borough,
+    bridge_highway_direction,
+    road_ramp,
+    --removed computed regions, unnecessary data
+    `vehicle_type`,
+     action_required,
+    urgency_level,
+    transit_impact_category,
+    county,
+    _data_source,
+    _load_time
+
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`311_service_requests`
+    )
+    select * from stg_311_service_requests
+    );
+  
+[0m15:22:44.266703 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:44.673392 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:b850c1ab-9c54-4e6d-b72f-8da4582aa5df&page=queryresults
+[0m15:22:44.674650 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:b850c1ab-9c54-4e6d-b72f-8da4582aa5df&page=queryresults
+[0m15:22:44.688992 [debug] [Thread-1 (]: Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:22:44.692249 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25648fc290>]}
+[0m15:22:44.693542 [error] [Thread-1 (]: 1 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.311_service_requests  [[31mERROR[0m in 0.53s]
+[0m15:22:44.695006 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.311_service_requests
+[0m15:22:44.696373 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.demographics
+[0m15:22:44.697985 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.311_service_requests' to be skipped because of status 'error'.  Reason: Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql.
+[0m15:22:44.699533 [info ] [Thread-1 (]: 2 of 6 START sql table model dbt_nyc_urban_data_stg.demographics ............... [RUN]
+[0m15:22:44.702676 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.311_service_requests, now model.nyc_urban_data.demographics)
+[0m15:22:44.703415 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.demographics
+[0m15:22:44.709721 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.demographics"
+[0m15:22:44.711644 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.demographics
+[0m15:22:44.720277 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.demographics"
+[0m15:22:44.723453 [debug] [Thread-1 (]: On model.nyc_urban_data.demographics: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.demographics"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`demographics`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_demographics as (
+    select
+    `Orig Order` as orig_order,
+    GeoType as geo_type,
+    Borough as borough,
+    GeoID as geo_id,
+    BCT2020 as bct2020,
+    GeoName as geo_name,
+    CDType as cd_type,
+    NTAType as nta_type,
+    safe_cast(Pop as float64) as pop,
+    safe_cast(PopP as float64) as pop_p,
+    HMex,
+    HMexP,
+    HCA,
+    HCAP,
+    HCACstRcn,
+    HCACstRcnP,
+    HCAGutmln,
+    HCAGutmlnP,
+    HCAHndrn,
+    HCAHndrnP,
+    HCANcrgn,
+    HCANcrgnP,
+    HCAPnmn,
+    HCAPnmnP,
+    HCASlvdrn,
+    HCASlvdrnP,
+    HSA,
+    HSAP,
+    HSAArgntn,
+    HSAArgntnP,
+    HSABlvn,
+    HSABlvnP,
+    HSAChln,
+    HSAChlnP,
+    HSAClmbn,
+    HSAClmbnP,
+    HSAEcudrn,
+    HSAEcudrnP,
+    HSAPrguyn,
+    HSAPrguynP,
+    HSAPrvn,
+    HSAPrvnP,
+    HSAUrgyn,
+    HSAUrgynP,
+    HSAVnzuln,
+    HSAVnzulnP,
+    HCH,
+    HCHP,
+    HCHCuban,
+    HCHCubanP,
+    HCHDmncn,
+    HCHDmncnP,
+    HCHPrtRcn,
+    HCHPrtRcnP,
+    HOth,
+    HOthP,
+    HOthSpnrd,
+    HOthSpnrdP,
+    HOthSpnsh,
+    HOthSpnshP,
+    HOthSpnAm,
+    HOthSpnAmP,
+    HOthGrfna,
+    HOthGrfnaP,
+    WEur,
+    WEurP,
+    WEurAlbn,
+    WEurAlbnP,
+    WEurArmn,
+    WEurArmnP,
+    WEurAstrn,
+    WEurAstrnP,
+    WEurAzrbjn,
+    WEurAzrbjnP,
+    WEurBlrsn,
+    WEurBlrsnP,
+    WEurBlgn,
+    WEurBlgnP,
+    WEurBsHrz,
+    WEurBsHrzP,
+    WEurBrtsh,
+    WEurBrtshP,
+    WEurBlgrn,
+    WEurBlgrnP,
+    WEurCrtn,
+    WEurCrtnP,
+    WEurCyprt,
+    WEurCyprtP,
+    WEurCzch,
+    WEurCzchP,
+    WEurDnsh,
+    WEurDnshP,
+    WEurDtch,
+    WEurDtchP,
+    WEurEnglsh,
+    WEurEnglshP,
+    WEurEstn,
+    WEurEstnP,
+    WEurFnnsh,
+    WEurFnnshP,
+    WEurFrnch,
+    WEurFrnchP,
+    WEurGrgn,
+    WEurGrgnP,
+    WEurGrmn,
+    WEurGrmnP,
+    WEurGrk,
+    WEurGrkP,
+    WEurHngrn,
+    WEurHngrnP,
+    WEurIrsh,
+    WEurIrshP,
+    WEurItln,
+    WEurItlnP,
+    WEurKsvn,
+    WEurKsvnP,
+    WEurLtvn,
+    WEurLtvnP,
+    WEurLthn,
+    WEurLthnP,
+    WEurMcdn,
+    WEurMcdnP,
+    WEurMlts,
+    WEurMltsP,
+    WEurMldvn,
+    WEurMldvnP,
+    WEurMntgrn,
+    WEurMntgrnP,
+    WEurNrwgn,
+    WEurNrwgnP,
+    WEurPlsh,
+    WEurPlshP,
+    WEurPrtgs,
+    WEurPrtgsP,
+    WEurRmn,
+    WEurRmnP,
+    WEurRsn,
+    WEurRsnP,
+    WEurScndvn,
+    WEurScndvnP,
+    WEurStIrsh,
+    WEurStIrshP,
+    WEurSctsh,
+    WEurSctshP,
+    WEurSrbn,
+    WEurSrbnP,
+    WEurSlvc,
+    WEurSlvcP,
+    WEurSlvk,
+    WEurSlvkP,
+    WEurSlvn,
+    WEurSlvnP,
+    WEurSwdsh,
+    WEurSwdshP,
+    WEurSwiss,
+    WEurSwissP,
+    WEurTrksh,
+    WEurTrkshP,
+    WEurUrkrn,
+    WEurUrkrnP,
+    WEurWlsh,
+    WEurWlshP,
+    WMENA,
+    WMENAP,
+    WMENAAlgrn,
+    WMENAAlgrnP,
+    WMENAArab,
+    WMENAArabP,
+    WMENAEgptn,
+    WMENAEgptnP,
+    WMENAIrn,
+    WMENAIrnP,
+    WMENAIrq,
+    WMENAIrqP,
+    WMENAIsrl,
+    WMENAIsrlP,
+    WMENAJrdn,
+    WMENAJrdnP,
+    WMENALbns,
+    WMENALbnsP,
+    WMENAMrcn,
+    WMENAMrcnP,
+    WMENAPlstn,
+    WMENAPlstnP,
+    WMENASyrn,
+    WMENASyrnP,
+    WMENATnsn,
+    WMENATnsnP,
+    WMENAYmn,
+    WMENAYmnP,
+    WOth,
+    WOthP,
+    WOthAstrln,
+    WOthAstrlnP,
+    WOthCndn,
+    WOthCndnP,
+    WOthFrCndn,
+    WOthFrCndnP,
+    WOthNZlndr,
+    WOthNZlndrP,
+    BAfrAm,
+    BAfrAmP,
+    BSSAf,
+    BSSAfP,
+    BSSAfBrknb,
+    BSSAfBrknbP,
+    BSSAfCmrn,
+    BSSAfCmrnP,
+    BSSAfCngls,
+    BSSAfCnglsP,
+    BSSAfEthpn,
+    BSSAfEthpnP,
+    BSSAfGmbn,
+    BSSAfGmbnP,
+    BSSAfGhn,
+    BSSAfGhnP,
+    BSSAfGnn,
+    BSSAfGnnP,
+    BSSAfIvrn,
+    BSSAfIvrnP,
+    BSSAfKnyn,
+    BSSAfKnynP,
+    BSSAfLbrn,
+    BSSAfLbrnP,
+    BSSAfMln,
+    BSSAfMlnP,
+    BSSAfNgrn,
+    BSSAfNgrnP,
+    BSSAfSngls,
+    BSSAfSnglsP,
+    BSSAfSrLn,
+    BSSAfSrLnP,
+    BSSAfSAfr,
+    BSSAfSAfrP,
+    BSSAfSdns,
+    BSSAfSdnsP,
+    BSSAfTgls,
+    BSSAfTglsP,
+    BCrb,
+    BCrbP,
+    BCrbAntBrb,
+    BCrbAntBrbP,
+    BCrbBhmn,
+    BCrbBhmnP,
+    BCrbBrbdn,
+    BCrbBrbdnP,
+    BCrbDmncIs,
+    BCrbDmncIsP,
+    BCrbGrndn,
+    BCrbGrndnP,
+    BCrbHtn,
+    BCrbHtnP,
+    BCrbJmcn,
+    BCrbJmcnP,
+    BCrbKtnNev,
+    BCrbKtnNevP,
+    BCrbStLuc,
+    BCrbStLucP,
+    BCrbTrTob,
+    BCrbTrTobP,
+    BCrbUSVgIs,
+    BCrbUSVgIsP,
+    BCrbVncntn,
+    BCrbVncntnP,
+    BCrbWind,
+    BCrbWindP,
+    BOth,
+    BOthP,
+    AIANAlkNtv,
+    AIANAlkNtvP,
+    AIANAIn,
+    AIANAInP,
+    AIANAInBfT,
+    AIANAInBfTP,
+    AIANAInChr,
+    AIANAInChrP,
+    AIANCnAmIn,
+    AIANCnAmInP,
+    AIANMxIn,
+    AIANMxInP,
+    AIANMxInAz,
+    AIANMxInAzP,
+    AIANSAI,
+    AIANSAIP,
+    AIANSAIEcI,
+    AIANSAIEcIP,
+    AIANSAIGy,
+    AIANSAIGyP,
+    AIANSAIInc,
+    AIANSAIIncP,
+    AIANCrb,
+    AIANCrbP,
+    AIANCrbTno,
+    AIANCrbTnoP,
+    AIANMsIn,
+    AIANMsInP,
+    AIANMsInMy,
+    AIANMsInMyP,
+    AEA,
+    AEAP,
+    AEAChnsNoT,
+    AEAChnsNoTP,
+    AEAJpns,
+    AEAJpnsP,
+    AEAKrn,
+    AEAKrnP,
+    AEATwns,
+    AEATwnsP,
+    ACA,
+    ACAP,
+    ACAAfghan,
+    ACAAfghanP,
+    ACAKazakh,
+    ACAKazakhP,
+    ACAKyrgyz,
+    ACAKyrgyzP,
+    ACATajik,
+    ACATajikP,
+    ACAUzbek,
+    ACAUzbekP,
+    ASA,
+    ASAP,
+    ASAAsnInd,
+    ASAAsnIndP,
+    ASABngldsh,
+    ASABngldshP,
+    ASANpls,
+    ASANplsP,
+    ASAPkstn,
+    ASAPkstnP,
+    ASASikh,
+    ASASikhP,
+    ASASrLnkn,
+    ASASrLnknP,
+    ASEA,
+    ASEAP,
+    ASEABrms,
+    ASEABrmsP,
+    ASEACmbdn,
+    ASEACmbdnP,
+    ASEAFlpn,
+    ASEAFlpnP,
+    ASEAIndnsn,
+    ASEAIndnsnP,
+    ASEAMlysn,
+    ASEAMlysnP,
+    ASEASngprn,
+    ASEASngprnP,
+    ASEAThai,
+    ASEAThaiP,
+    ASEAVtnms,
+    ASEAVtnmsP,
+    AOth,
+    AOthP,
+    NHPIPly,
+    NHPIPlyP,
+    NHPIPlyNH,
+    NHPIPlyNHP,
+    NHPIPlySmn,
+    NHPIPlySmnP,
+    NHPIMc,
+    NHPIMcP,
+    NHPIMcChmr,
+    NHPIMcChmrP,
+    SORBlzn,
+    SORBlznP,
+    SORBrzln,
+    SORBrzlnP,
+    SORGuyans,
+    SORGuyansP,
+    _data_source,
+    _load_time
+
+from `risyalakehouse`.`nyc_urban_data_raw`.`demographics`
+    )
+    select * from stg_demographics
+    );
+  
+[0m15:22:44.725554 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:45.074611 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:85c4a7b8-06f0-4ad7-9058-ac046b4a5ce6&page=queryresults
+[0m15:22:45.076194 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:85c4a7b8-06f0-4ad7-9058-ac046b4a5ce6&page=queryresults
+[0m15:22:45.087077 [debug] [Thread-1 (]: Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql
+[0m15:22:45.088033 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2564833540>]}
+[0m15:22:45.088996 [error] [Thread-1 (]: 2 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.demographics ...... [[31mERROR[0m in 0.39s]
+[0m15:22:45.089806 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.demographics
+[0m15:22:45.090341 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.land_use
+[0m15:22:45.091035 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.demographics' to be skipped because of status 'error'.  Reason: Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql.
+[0m15:22:45.091713 [info ] [Thread-1 (]: 3 of 6 START sql table model dbt_nyc_urban_data_stg.land_use ................... [RUN]
+[0m15:22:45.092513 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.demographics, now model.nyc_urban_data.land_use)
+[0m15:22:45.093018 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.land_use
+[0m15:22:45.097057 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.land_use"
+[0m15:22:45.098594 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.land_use
+[0m15:22:45.101596 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.land_use"
+[0m15:22:45.102719 [debug] [Thread-1 (]: On model.nyc_urban_data.land_use: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.land_use"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`land_use`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_land_use as (
+  select
+    borough,
+    `Tax block` as tax_block,
+    `Tax lot` as tax_lot,
+    safe_cast(`community board` as int64) as community_board,
+    safe_cast(`census tract 2010` as int64) as census_tract_2010,
+    safe_cast(cb2010 as int64) as cb2010,
+    safe_cast(schooldist as int64) as schooldist,
+    safe_cast(`council district` as int64) as council_district,
+    safe_cast(postcode as int64) as zipcode,
+    firecomp,
+    safe_cast(policeprct as int64) as policeprct,
+    safe_cast(healtharea as int64) as healtharea,
+    safe_cast(sanitboro as int64) as sanitboro,
+    sanitsub,
+    address,
+    zonedist1,
+    zonedist2,
+    zonedist3,
+    zonedist4,
+    overlay1,
+    overlay2,
+    spdist1,
+    spdist2,
+    --remove spdist3, all null
+    ltdheight,
+    splitzone,
+    bldgclass,
+    safe_cast(landuse as int64) as landuse,
+    safe_cast(easements as int64) as easements,
+    ownertype,
+    -- replace 'UNAVAILABLE OWNER' with null
+    case ownername when 'UNAVAILABLE OWNER' then null else ownername end as ownername,
+    safe_cast(lotarea as int64) as lotarea,
+    safe_cast(bldgarea as int64) as bldgarea,
+    safe_cast(comarea as int64) as comarea,
+    safe_cast(resarea as int64) as resarea,
+    safe_cast(officearea as int64) as officearea,
+    safe_cast(retailarea as int64) as retailarea,
+    safe_cast(garagearea as int64) as garagearea,
+    safe_cast(strgearea as int64) as strgearea,
+    safe_cast(factryarea as int64) as factryarea,
+    safe_cast(otherarea as int64) as otherarea,
+    safe_cast(areasource as int64) as areasource,
+    safe_cast(numbldgs as int64) as numbldgs,
+    numfloors,
+    safe_cast(unitsres as int64) as unitsres,
+    safe_cast(unitstotal as int64) as unitstotal,
+    lotfront,
+    lotdepth,
+    bldgfront,
+    bldgdepth,
+    ext,
+    safe_cast(proxcode as int64) as proxcode,
+    irrlotcode,
+    safe_cast(lottype as int64) as lottype,
+    safe_cast(bsmtcode as int64) as bsmtcode,
+    safe_cast(assessland as int64) as assessland,
+    safe_cast(assesstot as int64) as assesstot,
+    safe_cast(exempttot as int64) as exempttot,
+    safe_cast(yearbuilt as int64) as yearbuilt,
+    safe_cast(yearalter1 as int64) as yearalter1,
+    safe_cast(yearalter2 as int64) as yearalter2,
+    histdist,
+    landmark,
+    builtfar,
+    residfar,
+    commfar,
+    facilfar,
+    borocode,
+    BBL as bbl,
+    safe_cast(condono as int64) as condono,
+    --remove tract2010
+    xcoord,
+    ycoord,
+    latitude,
+    longitude,
+    zonemap,
+    zmcode,
+    sanborn,
+    safe_cast(taxmap as int64) as taxmap,
+    edesignum,
+    safe_cast(appbbl as int64) as appbbl,
+    safe_cast(appdate as DATE format 'MM/DD/YYYY') as app_date,
+    plutomapid,
+    version,
+    safe_cast(sanitdistrict as int64) as sanitdistrict,
+    safe_cast(healthcenterdistrict as int64) as healthcenterdistrict,
+    safe_cast(firm07_flag as int64) as firm07_flag,
+    safe_cast(pfirm15_flag as int64) as pfirm15_flag,
+    --remove rpaddate
+    --remove dcasdate
+    --remove zoningdate
+    --remove landmkdate
+    --remove basempdate
+    --remove masdate
+    --remove polidate
+    --remove edesignate
+    --remove geom
+    --remove dcpedited
+    --remove notes
+    safe_cast(bct2020 as int64) as bct2020,
+    safe_cast(bctcb2020 as int64) as bctcb2020,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`land_use`
+    )
+    select * from stg_land_use
+    );
+  
+[0m15:22:45.103583 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:45.445530 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:00a47a4b-1dd3-4df9-ba23-3ab52155c6a7&page=queryresults
+[0m15:22:45.446824 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:00a47a4b-1dd3-4df9-ba23-3ab52155c6a7&page=queryresults
+[0m15:22:45.456521 [debug] [Thread-1 (]: Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql
+[0m15:22:45.457517 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25626b0690>]}
+[0m15:22:45.458749 [error] [Thread-1 (]: 3 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.land_use .......... [[31mERROR[0m in 0.36s]
+[0m15:22:45.459756 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.land_use
+[0m15:22:45.460434 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:22:45.461519 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.land_use' to be skipped because of status 'error'.  Reason: Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql.
+[0m15:22:45.462664 [info ] [Thread-1 (]: 4 of 6 START sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic ... [RUN]
+[0m15:22:45.463739 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.land_use, now model.nyc_urban_data.nypd_complaints_historic)
+[0m15:22:45.464356 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.nypd_complaints_historic
+[0m15:22:45.469089 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:22:45.470001 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.nypd_complaints_historic
+[0m15:22:45.473616 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:22:45.474673 [debug] [Thread-1 (]: On model.nyc_urban_data.nypd_complaints_historic: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.nypd_complaints_historic"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`nypd_complaints_historic`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_nypd_complaints_historic as (
+  select
+  cmplnt_num,
+  cmplnt_fr_dt,
+  safe_cast(cmplnt_fr_tm as TIME) as cmplnt_fr_tm,
+  cmplnt_to_dt,
+  safe_cast(cmplnt_to_tm as TIME) as cmplnt_to_tm,
+  addr_pct_cd,
+  rpt_dt,
+  ky_cd,
+  ofns_desc,
+  pd_cd,
+  pd_desc,
+  crm_atpt_cptd_cd,
+  law_cat_cd,
+  boro_nm as borough,
+  loc_of_occur_desc,
+  prem_typ_desc,
+  juris_desc,
+  jurisdiction_code,
+  parks_nm,
+  hadevelopt,
+  x_coord_cd,
+  y_coord_cd,
+  case susp_age_group when 'UNKNOWN' then null else susp_age_group end as susp_age_group,
+  susp_race,
+  susp_sex,
+  latitude,
+  longitude,
+  lat_lon,
+  patrol_boro as patrol_borough,
+  station_name,
+  case vic_age_group when 'UNKNOWN' then null else vic_age_group end as vic_age_group,
+  vic_race,
+  vic_sex,
+  --removing computed region fields, unnecessary
+  housing_psa,
+  transit_district,
+  served_lines,
+  _data_source,
+  _load_time
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`nypd_complaints_historic`
+    )
+    select * from stg_nypd_complaints_historic
+    );
+  
+[0m15:22:45.475446 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:45.790169 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:fd4734e1-ac98-4ff8-9aa3-6b0e9c4b023f&page=queryresults
+[0m15:22:45.791361 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:fd4734e1-ac98-4ff8-9aa3-6b0e9c4b023f&page=queryresults
+[0m15:22:45.810567 [debug] [Thread-1 (]: Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:22:45.812377 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f256266f550>]}
+[0m15:22:45.814840 [error] [Thread-1 (]: 4 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic  [[31mERROR[0m in 0.35s]
+[0m15:22:45.817055 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:22:45.818260 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.traffic_volume
+[0m15:22:45.819426 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.nypd_complaints_historic' to be skipped because of status 'error'.  Reason: Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql.
+[0m15:22:45.820590 [info ] [Thread-1 (]: 5 of 6 START sql table model dbt_nyc_urban_data_stg.traffic_volume ............. [RUN]
+[0m15:22:45.821459 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.nypd_complaints_historic, now model.nyc_urban_data.traffic_volume)
+[0m15:22:45.822003 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.traffic_volume
+[0m15:22:45.826856 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.traffic_volume"
+[0m15:22:45.828036 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.traffic_volume
+[0m15:22:45.832975 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.traffic_volume"
+[0m15:22:45.835871 [debug] [Thread-1 (]: On model.nyc_urban_data.traffic_volume: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.traffic_volume"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`traffic_volume`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_traffic_volume as (
+  select
+    requestid as request_id,
+    boro as borough,
+    yr,
+    m,
+    d,
+    hh,
+    mm,
+    vol,
+    segmentid as segment_id,
+    wktgeom,
+    street,
+    fromst,
+    tost,
+    direction,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`traffic_volume`
+    )
+    select * from stg_traffic_volume
+    );
+  
+[0m15:22:45.838923 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:46.181540 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:7c69bd3d-5a10-44b6-bfb5-604b836e2a5d&page=queryresults
+[0m15:22:46.182625 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:7c69bd3d-5a10-44b6-bfb5-604b836e2a5d&page=queryresults
+[0m15:22:46.191969 [debug] [Thread-1 (]: Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:22:46.192988 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25626aab30>]}
+[0m15:22:46.194100 [error] [Thread-1 (]: 5 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.traffic_volume .... [[31mERROR[0m in 0.37s]
+[0m15:22:46.195017 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.traffic_volume
+[0m15:22:46.195676 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.transit_map
+[0m15:22:46.196518 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.traffic_volume' to be skipped because of status 'error'.  Reason: Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql.
+[0m15:22:46.197424 [info ] [Thread-1 (]: 6 of 6 START sql table model dbt_nyc_urban_data_stg.transit_map ................ [RUN]
+[0m15:22:46.198450 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.traffic_volume, now model.nyc_urban_data.transit_map)
+[0m15:22:46.199090 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.transit_map
+[0m15:22:46.204549 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.transit_map"
+[0m15:22:46.205539 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.transit_map
+[0m15:22:46.208795 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.transit_map"
+[0m15:22:46.209669 [debug] [Thread-1 (]: On model.nyc_urban_data.transit_map: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.transit_map"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`transit_map`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_transit_map as (
+    select *
+    from `risyalakehouse`.`nyc_urban_data_raw`.`transit_map`
+    )
+    select * from stg_transit_map
+    );
+  
+[0m15:22:46.210333 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:22:46.543000 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:c9312e9e-d0a5-450f-b7ed-c39055d842de&page=queryresults
+[0m15:22:46.544440 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:c9312e9e-d0a5-450f-b7ed-c39055d842de&page=queryresults
+[0m15:22:46.562802 [debug] [Thread-1 (]: Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql
+[0m15:22:46.565775 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2447ce8b-c8c9-4327-9430-412337966cf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25626d4710>]}
+[0m15:22:46.568544 [error] [Thread-1 (]: 6 of 6 ERROR creating sql table model dbt_nyc_urban_data_stg.transit_map ....... [[31mERROR[0m in 0.37s]
+[0m15:22:46.570882 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.transit_map
+[0m15:22:46.573646 [debug] [Thread-4 (]: Marking all children of 'model.nyc_urban_data.transit_map' to be skipped because of status 'error'.  Reason: Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql.
+[0m15:22:46.577088 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:22:46.582411 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:22:46.583689 [debug] [MainThread]: Connection 'model.nyc_urban_data.transit_map' was properly closed.
+[0m15:22:46.585174 [info ] [MainThread]: 
+[0m15:22:46.586557 [info ] [MainThread]: Finished running 6 table models in 0 hours 0 minutes and 3.27 seconds (3.27s).
+[0m15:22:46.590183 [debug] [MainThread]: Command end result
+[0m15:22:46.651372 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:22:46.654536 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:22:46.662872 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m15:22:46.663418 [info ] [MainThread]: 
+[0m15:22:46.663884 [info ] [MainThread]: [31mCompleted with 6 errors, 0 partial successes, and 0 warnings:[0m
+[0m15:22:46.664271 [info ] [MainThread]: 
+[0m15:22:46.664714 [error] [MainThread]: [31mFailure in model 311_service_requests (models/stg/311_service_requests.sql)[0m
+[0m15:22:46.665133 [error] [MainThread]:   Database Error in model 311_service_requests (models/stg/311_service_requests.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:22:46.665476 [info ] [MainThread]: 
+[0m15:22:46.665872 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/311_service_requests.sql
+[0m15:22:46.666231 [info ] [MainThread]: 
+[0m15:22:46.666652 [error] [MainThread]: [31mFailure in model demographics (models/stg/demographics.sql)[0m
+[0m15:22:46.667055 [error] [MainThread]:   Database Error in model demographics (models/stg/demographics.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/demographics.sql
+[0m15:22:46.667384 [info ] [MainThread]: 
+[0m15:22:46.667764 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/demographics.sql
+[0m15:22:46.668073 [info ] [MainThread]: 
+[0m15:22:46.668452 [error] [MainThread]: [31mFailure in model land_use (models/stg/land_use.sql)[0m
+[0m15:22:46.668850 [error] [MainThread]:   Database Error in model land_use (models/stg/land_use.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/land_use.sql
+[0m15:22:46.669182 [info ] [MainThread]: 
+[0m15:22:46.669592 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/land_use.sql
+[0m15:22:46.669917 [info ] [MainThread]: 
+[0m15:22:46.670332 [error] [MainThread]: [31mFailure in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)[0m
+[0m15:22:46.670878 [error] [MainThread]:   Database Error in model nypd_complaints_historic (models/stg/nypd_complaints_historic.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:22:46.671381 [info ] [MainThread]: 
+[0m15:22:46.671779 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/nypd_complaints_historic.sql
+[0m15:22:46.672091 [info ] [MainThread]: 
+[0m15:22:46.672477 [error] [MainThread]: [31mFailure in model traffic_volume (models/stg/traffic_volume.sql)[0m
+[0m15:22:46.672850 [error] [MainThread]:   Database Error in model traffic_volume (models/stg/traffic_volume.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:22:46.673159 [info ] [MainThread]: 
+[0m15:22:46.673545 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/traffic_volume.sql
+[0m15:22:46.673856 [info ] [MainThread]: 
+[0m15:22:46.674242 [error] [MainThread]: [31mFailure in model transit_map (models/stg/transit_map.sql)[0m
+[0m15:22:46.674638 [error] [MainThread]:   Database Error in model transit_map (models/stg/transit_map.sql)
+  Not found: Dataset risyalakehouse:dbt_nyc_urban_data_stg was not found in location us-central1
+  compiled code at target/run/nyc_urban_data/models/stg/transit_map.sql
+[0m15:22:46.674950 [info ] [MainThread]: 
+[0m15:22:46.675338 [info ] [MainThread]:   compiled code at target/compiled/nyc_urban_data/models/stg/transit_map.sql
+[0m15:22:46.675670 [info ] [MainThread]: 
+[0m15:22:46.676076 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=6 SKIP=0 NO-OP=0 TOTAL=6
+[0m15:22:46.677348 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 7.047024, "process_in_blocks": "0", "process_kernel_time": 0.441126, "process_mem_max_rss": "386316", "process_out_blocks": "2648", "process_user_time": 7.204238}
+[0m15:22:46.678078 [debug] [MainThread]: Command `dbt run` failed at 15:22:46.677940 after 7.05 seconds
+[0m15:22:46.678673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f256266af30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2564896ab0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f259956a7b0>]}
+[0m15:22:46.679238 [debug] [MainThread]: Flushing usage events
+[0m15:22:46.920562 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:24:19.107258 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c6c86c6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c6c04cf50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c6bae3ed0>]}
+
+
+============================== 15:24:19.112124 | 3a5bee57-f846-43f6-ad57-eaaa7da200b9 ==============================
+[0m15:24:19.112124 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:24:19.112888 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'static_parser': 'True', 'quiet': 'False', 'debug': 'False', 'use_experimental_parser': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'invocation_command': 'dbt run', 'version_check': 'True', 'log_format': 'default', 'partial_parse': 'True', 'write_json': 'True', 'empty': 'False', 'warn_error': 'None', 'profiles_dir': '/home/yahyak/.dbt', 'no_print': 'None', 'fail_fast': 'False', 'printer_width': '80', 'log_cache_events': 'False', 'target_path': 'None', 'use_colors': 'True'}
+[0m15:24:21.996933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c6c638640>]}
+[0m15:24:22.081014 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c37ab5ae0>]}
+[0m15:24:22.081932 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m15:24:22.233648 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m15:24:22.360902 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:24:22.361488 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:24:22.368639 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.nyc_urban_data.mrt
+- models.nyc_urban_data.int
+[0m15:24:22.416434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c376ba250>]}
+[0m15:24:22.520684 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:24:22.522795 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:24:22.542596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c6c1d09b0>]}
+[0m15:24:22.543330 [info ] [MainThread]: Found 6 models, 6 data tests, 6 sources, 513 macros
+[0m15:24:22.543806 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c378b8130>]}
+[0m15:24:22.546536 [info ] [MainThread]: 
+[0m15:24:22.547076 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:24:22.547481 [info ] [MainThread]: 
+[0m15:24:22.548093 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m15:24:22.553631 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse'
+[0m15:24:22.554734 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:24:23.005183 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_risyalakehouse, now create_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m15:24:23.006248 [debug] [ThreadPool]: Creating schema "database: "risyalakehouse"
+schema: "dbt_nyc_urban_data_stg"
+"
+[0m15:24:23.022376 [debug] [ThreadPool]: On create_risyalakehouse_dbt_nyc_urban_data_stg: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "connection_name": "create_risyalakehouse_dbt_nyc_urban_data_stg"} */
+create schema if not exists `risyalakehouse`.`dbt_nyc_urban_data_stg`
+  
+[0m15:24:23.023074 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:24:23.399670 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:1a4b5a60-add9-4cd6-b7c4-6e5c1140094c&page=queryresults
+[0m15:24:24.187045 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_risyalakehouse_dbt_nyc_urban_data_stg, now list_risyalakehouse_dbt_nyc_urban_data_stg)
+[0m15:24:24.187863 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:24:24.508679 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c368a1b20>]}
+[0m15:24:24.509734 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:24:24.514809 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.311_service_requests
+[0m15:24:24.515962 [info ] [Thread-1 (]: 1 of 6 START sql table model dbt_nyc_urban_data_stg.311_service_requests ....... [RUN]
+[0m15:24:24.516909 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now model.nyc_urban_data.311_service_requests)
+[0m15:24:24.517720 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.311_service_requests
+[0m15:24:24.532267 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.311_service_requests"
+[0m15:24:24.534184 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.311_service_requests
+[0m15:24:24.607835 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.311_service_requests"
+[0m15:24:24.608969 [debug] [Thread-1 (]: On model.nyc_urban_data.311_service_requests: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.311_service_requests"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`311_service_requests`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_311_service_requests as (
+  select
+    unique_key,
+    created_date,
+    closed_date,
+    agency,
+    agency_name,
+    complaint_type,
+    descriptor,
+    location_type,
+    incident_zip,
+    incident_address,
+    street_name,
+    cross_street_1,
+    cross_street_2,
+    intersection_street_1,
+    intersection_street_2,
+    address_type,
+    city,
+    landmark,
+    facility_type,
+    status,
+    due_date,
+    resolution_description,
+    resolution_action_updated_date,
+    community_board,
+    bbl,
+    borough,
+    x_coordinate_state_plane,
+    y_coordinate_state_plane,
+    open_data_channel_type,
+    park_facility_name,
+    park_borough,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.latitude') AS FLOAT64) as request_latitude,
+    CAST(JSON_EXTRACT_SCALAR(REPLACE(location, "'", '"'), '$.longitude') AS FLOAT64) as request_longitude,
+    bridge_highway_name,
+    bridge_highway_segment,
+    taxi_pick_up_location,
+    taxi_company_borough,
+    bridge_highway_direction,
+    road_ramp,
+    --removed computed regions, unnecessary data
+    `vehicle_type`,
+     action_required,
+    urgency_level,
+    transit_impact_category,
+    county,
+    _data_source,
+    _load_time
+
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`311_service_requests`
+    )
+    select * from stg_311_service_requests
+    );
+  
+[0m15:24:24.609677 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:25.202241 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:13707065-0983-44c9-9bdc-d2fb3e2c0b93&page=queryresults
+[0m15:24:27.952631 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c368050d0>]}
+[0m15:24:27.953741 [info ] [Thread-1 (]: 1 of 6 OK created sql table model dbt_nyc_urban_data_stg.311_service_requests .. [[32mCREATE TABLE (23.7k rows, 15.4 MiB processed)[0m in 3.43s]
+[0m15:24:27.954643 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.311_service_requests
+[0m15:24:27.955236 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.demographics
+[0m15:24:27.955881 [info ] [Thread-1 (]: 2 of 6 START sql table model dbt_nyc_urban_data_stg.demographics ............... [RUN]
+[0m15:24:27.956531 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.311_service_requests, now model.nyc_urban_data.demographics)
+[0m15:24:27.957065 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.demographics
+[0m15:24:27.962129 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.demographics"
+[0m15:24:27.963621 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.demographics
+[0m15:24:27.967483 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.demographics"
+[0m15:24:27.969415 [debug] [Thread-1 (]: On model.nyc_urban_data.demographics: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.demographics"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`demographics`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_demographics as (
+    select
+    `Orig Order` as orig_order,
+    GeoType as geo_type,
+    Borough as borough,
+    GeoID as geo_id,
+    BCT2020 as bct2020,
+    GeoName as geo_name,
+    CDType as cd_type,
+    NTAType as nta_type,
+    safe_cast(Pop as float64) as pop,
+    safe_cast(PopP as float64) as pop_p,
+    HMex,
+    HMexP,
+    HCA,
+    HCAP,
+    HCACstRcn,
+    HCACstRcnP,
+    HCAGutmln,
+    HCAGutmlnP,
+    HCAHndrn,
+    HCAHndrnP,
+    HCANcrgn,
+    HCANcrgnP,
+    HCAPnmn,
+    HCAPnmnP,
+    HCASlvdrn,
+    HCASlvdrnP,
+    HSA,
+    HSAP,
+    HSAArgntn,
+    HSAArgntnP,
+    HSABlvn,
+    HSABlvnP,
+    HSAChln,
+    HSAChlnP,
+    HSAClmbn,
+    HSAClmbnP,
+    HSAEcudrn,
+    HSAEcudrnP,
+    HSAPrguyn,
+    HSAPrguynP,
+    HSAPrvn,
+    HSAPrvnP,
+    HSAUrgyn,
+    HSAUrgynP,
+    HSAVnzuln,
+    HSAVnzulnP,
+    HCH,
+    HCHP,
+    HCHCuban,
+    HCHCubanP,
+    HCHDmncn,
+    HCHDmncnP,
+    HCHPrtRcn,
+    HCHPrtRcnP,
+    HOth,
+    HOthP,
+    HOthSpnrd,
+    HOthSpnrdP,
+    HOthSpnsh,
+    HOthSpnshP,
+    HOthSpnAm,
+    HOthSpnAmP,
+    HOthGrfna,
+    HOthGrfnaP,
+    WEur,
+    WEurP,
+    WEurAlbn,
+    WEurAlbnP,
+    WEurArmn,
+    WEurArmnP,
+    WEurAstrn,
+    WEurAstrnP,
+    WEurAzrbjn,
+    WEurAzrbjnP,
+    WEurBlrsn,
+    WEurBlrsnP,
+    WEurBlgn,
+    WEurBlgnP,
+    WEurBsHrz,
+    WEurBsHrzP,
+    WEurBrtsh,
+    WEurBrtshP,
+    WEurBlgrn,
+    WEurBlgrnP,
+    WEurCrtn,
+    WEurCrtnP,
+    WEurCyprt,
+    WEurCyprtP,
+    WEurCzch,
+    WEurCzchP,
+    WEurDnsh,
+    WEurDnshP,
+    WEurDtch,
+    WEurDtchP,
+    WEurEnglsh,
+    WEurEnglshP,
+    WEurEstn,
+    WEurEstnP,
+    WEurFnnsh,
+    WEurFnnshP,
+    WEurFrnch,
+    WEurFrnchP,
+    WEurGrgn,
+    WEurGrgnP,
+    WEurGrmn,
+    WEurGrmnP,
+    WEurGrk,
+    WEurGrkP,
+    WEurHngrn,
+    WEurHngrnP,
+    WEurIrsh,
+    WEurIrshP,
+    WEurItln,
+    WEurItlnP,
+    WEurKsvn,
+    WEurKsvnP,
+    WEurLtvn,
+    WEurLtvnP,
+    WEurLthn,
+    WEurLthnP,
+    WEurMcdn,
+    WEurMcdnP,
+    WEurMlts,
+    WEurMltsP,
+    WEurMldvn,
+    WEurMldvnP,
+    WEurMntgrn,
+    WEurMntgrnP,
+    WEurNrwgn,
+    WEurNrwgnP,
+    WEurPlsh,
+    WEurPlshP,
+    WEurPrtgs,
+    WEurPrtgsP,
+    WEurRmn,
+    WEurRmnP,
+    WEurRsn,
+    WEurRsnP,
+    WEurScndvn,
+    WEurScndvnP,
+    WEurStIrsh,
+    WEurStIrshP,
+    WEurSctsh,
+    WEurSctshP,
+    WEurSrbn,
+    WEurSrbnP,
+    WEurSlvc,
+    WEurSlvcP,
+    WEurSlvk,
+    WEurSlvkP,
+    WEurSlvn,
+    WEurSlvnP,
+    WEurSwdsh,
+    WEurSwdshP,
+    WEurSwiss,
+    WEurSwissP,
+    WEurTrksh,
+    WEurTrkshP,
+    WEurUrkrn,
+    WEurUrkrnP,
+    WEurWlsh,
+    WEurWlshP,
+    WMENA,
+    WMENAP,
+    WMENAAlgrn,
+    WMENAAlgrnP,
+    WMENAArab,
+    WMENAArabP,
+    WMENAEgptn,
+    WMENAEgptnP,
+    WMENAIrn,
+    WMENAIrnP,
+    WMENAIrq,
+    WMENAIrqP,
+    WMENAIsrl,
+    WMENAIsrlP,
+    WMENAJrdn,
+    WMENAJrdnP,
+    WMENALbns,
+    WMENALbnsP,
+    WMENAMrcn,
+    WMENAMrcnP,
+    WMENAPlstn,
+    WMENAPlstnP,
+    WMENASyrn,
+    WMENASyrnP,
+    WMENATnsn,
+    WMENATnsnP,
+    WMENAYmn,
+    WMENAYmnP,
+    WOth,
+    WOthP,
+    WOthAstrln,
+    WOthAstrlnP,
+    WOthCndn,
+    WOthCndnP,
+    WOthFrCndn,
+    WOthFrCndnP,
+    WOthNZlndr,
+    WOthNZlndrP,
+    BAfrAm,
+    BAfrAmP,
+    BSSAf,
+    BSSAfP,
+    BSSAfBrknb,
+    BSSAfBrknbP,
+    BSSAfCmrn,
+    BSSAfCmrnP,
+    BSSAfCngls,
+    BSSAfCnglsP,
+    BSSAfEthpn,
+    BSSAfEthpnP,
+    BSSAfGmbn,
+    BSSAfGmbnP,
+    BSSAfGhn,
+    BSSAfGhnP,
+    BSSAfGnn,
+    BSSAfGnnP,
+    BSSAfIvrn,
+    BSSAfIvrnP,
+    BSSAfKnyn,
+    BSSAfKnynP,
+    BSSAfLbrn,
+    BSSAfLbrnP,
+    BSSAfMln,
+    BSSAfMlnP,
+    BSSAfNgrn,
+    BSSAfNgrnP,
+    BSSAfSngls,
+    BSSAfSnglsP,
+    BSSAfSrLn,
+    BSSAfSrLnP,
+    BSSAfSAfr,
+    BSSAfSAfrP,
+    BSSAfSdns,
+    BSSAfSdnsP,
+    BSSAfTgls,
+    BSSAfTglsP,
+    BCrb,
+    BCrbP,
+    BCrbAntBrb,
+    BCrbAntBrbP,
+    BCrbBhmn,
+    BCrbBhmnP,
+    BCrbBrbdn,
+    BCrbBrbdnP,
+    BCrbDmncIs,
+    BCrbDmncIsP,
+    BCrbGrndn,
+    BCrbGrndnP,
+    BCrbHtn,
+    BCrbHtnP,
+    BCrbJmcn,
+    BCrbJmcnP,
+    BCrbKtnNev,
+    BCrbKtnNevP,
+    BCrbStLuc,
+    BCrbStLucP,
+    BCrbTrTob,
+    BCrbTrTobP,
+    BCrbUSVgIs,
+    BCrbUSVgIsP,
+    BCrbVncntn,
+    BCrbVncntnP,
+    BCrbWind,
+    BCrbWindP,
+    BOth,
+    BOthP,
+    AIANAlkNtv,
+    AIANAlkNtvP,
+    AIANAIn,
+    AIANAInP,
+    AIANAInBfT,
+    AIANAInBfTP,
+    AIANAInChr,
+    AIANAInChrP,
+    AIANCnAmIn,
+    AIANCnAmInP,
+    AIANMxIn,
+    AIANMxInP,
+    AIANMxInAz,
+    AIANMxInAzP,
+    AIANSAI,
+    AIANSAIP,
+    AIANSAIEcI,
+    AIANSAIEcIP,
+    AIANSAIGy,
+    AIANSAIGyP,
+    AIANSAIInc,
+    AIANSAIIncP,
+    AIANCrb,
+    AIANCrbP,
+    AIANCrbTno,
+    AIANCrbTnoP,
+    AIANMsIn,
+    AIANMsInP,
+    AIANMsInMy,
+    AIANMsInMyP,
+    AEA,
+    AEAP,
+    AEAChnsNoT,
+    AEAChnsNoTP,
+    AEAJpns,
+    AEAJpnsP,
+    AEAKrn,
+    AEAKrnP,
+    AEATwns,
+    AEATwnsP,
+    ACA,
+    ACAP,
+    ACAAfghan,
+    ACAAfghanP,
+    ACAKazakh,
+    ACAKazakhP,
+    ACAKyrgyz,
+    ACAKyrgyzP,
+    ACATajik,
+    ACATajikP,
+    ACAUzbek,
+    ACAUzbekP,
+    ASA,
+    ASAP,
+    ASAAsnInd,
+    ASAAsnIndP,
+    ASABngldsh,
+    ASABngldshP,
+    ASANpls,
+    ASANplsP,
+    ASAPkstn,
+    ASAPkstnP,
+    ASASikh,
+    ASASikhP,
+    ASASrLnkn,
+    ASASrLnknP,
+    ASEA,
+    ASEAP,
+    ASEABrms,
+    ASEABrmsP,
+    ASEACmbdn,
+    ASEACmbdnP,
+    ASEAFlpn,
+    ASEAFlpnP,
+    ASEAIndnsn,
+    ASEAIndnsnP,
+    ASEAMlysn,
+    ASEAMlysnP,
+    ASEASngprn,
+    ASEASngprnP,
+    ASEAThai,
+    ASEAThaiP,
+    ASEAVtnms,
+    ASEAVtnmsP,
+    AOth,
+    AOthP,
+    NHPIPly,
+    NHPIPlyP,
+    NHPIPlyNH,
+    NHPIPlyNHP,
+    NHPIPlySmn,
+    NHPIPlySmnP,
+    NHPIMc,
+    NHPIMcP,
+    NHPIMcChmr,
+    NHPIMcChmrP,
+    SORBlzn,
+    SORBlznP,
+    SORBrzln,
+    SORBrzlnP,
+    SORGuyans,
+    SORGuyansP,
+    _data_source,
+    _load_time
+
+from `risyalakehouse`.`nyc_urban_data_raw`.`demographics`
+    )
+    select * from stg_demographics
+    );
+  
+[0m15:24:27.970790 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:28.497558 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:2da2e39c-6b67-432d-a0f5-f2282c71cf7b&page=queryresults
+[0m15:24:30.847997 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c37313b70>]}
+[0m15:24:30.849935 [info ] [Thread-1 (]: 2 of 6 OK created sql table model dbt_nyc_urban_data_stg.demographics .......... [[32mCREATE TABLE (2.7k rows, 1.6 MiB processed)[0m in 2.89s]
+[0m15:24:30.851022 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.demographics
+[0m15:24:30.852112 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.land_use
+[0m15:24:30.854188 [info ] [Thread-1 (]: 3 of 6 START sql table model dbt_nyc_urban_data_stg.land_use ................... [RUN]
+[0m15:24:30.856636 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.demographics, now model.nyc_urban_data.land_use)
+[0m15:24:30.858675 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.land_use
+[0m15:24:30.867770 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.land_use"
+[0m15:24:30.868911 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.land_use
+[0m15:24:30.874183 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.land_use"
+[0m15:24:30.877501 [debug] [Thread-1 (]: On model.nyc_urban_data.land_use: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.land_use"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`land_use`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_land_use as (
+  select
+    borough,
+    `Tax block` as tax_block,
+    `Tax lot` as tax_lot,
+    safe_cast(`community board` as int64) as community_board,
+    safe_cast(`census tract 2010` as int64) as census_tract_2010,
+    safe_cast(cb2010 as int64) as cb2010,
+    safe_cast(schooldist as int64) as schooldist,
+    safe_cast(`council district` as int64) as council_district,
+    safe_cast(postcode as int64) as zipcode,
+    firecomp,
+    safe_cast(policeprct as int64) as policeprct,
+    safe_cast(healtharea as int64) as healtharea,
+    safe_cast(sanitboro as int64) as sanitboro,
+    sanitsub,
+    address,
+    zonedist1,
+    zonedist2,
+    zonedist3,
+    zonedist4,
+    overlay1,
+    overlay2,
+    spdist1,
+    spdist2,
+    --remove spdist3, all null
+    ltdheight,
+    splitzone,
+    bldgclass,
+    safe_cast(landuse as int64) as landuse,
+    safe_cast(easements as int64) as easements,
+    ownertype,
+    -- replace 'UNAVAILABLE OWNER' with null
+    case ownername when 'UNAVAILABLE OWNER' then null else ownername end as ownername,
+    safe_cast(lotarea as int64) as lotarea,
+    safe_cast(bldgarea as int64) as bldgarea,
+    safe_cast(comarea as int64) as comarea,
+    safe_cast(resarea as int64) as resarea,
+    safe_cast(officearea as int64) as officearea,
+    safe_cast(retailarea as int64) as retailarea,
+    safe_cast(garagearea as int64) as garagearea,
+    safe_cast(strgearea as int64) as strgearea,
+    safe_cast(factryarea as int64) as factryarea,
+    safe_cast(otherarea as int64) as otherarea,
+    safe_cast(areasource as int64) as areasource,
+    safe_cast(numbldgs as int64) as numbldgs,
+    numfloors,
+    safe_cast(unitsres as int64) as unitsres,
+    safe_cast(unitstotal as int64) as unitstotal,
+    lotfront,
+    lotdepth,
+    bldgfront,
+    bldgdepth,
+    ext,
+    safe_cast(proxcode as int64) as proxcode,
+    irrlotcode,
+    safe_cast(lottype as int64) as lottype,
+    safe_cast(bsmtcode as int64) as bsmtcode,
+    safe_cast(assessland as int64) as assessland,
+    safe_cast(assesstot as int64) as assesstot,
+    safe_cast(exempttot as int64) as exempttot,
+    safe_cast(yearbuilt as int64) as yearbuilt,
+    safe_cast(yearalter1 as int64) as yearalter1,
+    safe_cast(yearalter2 as int64) as yearalter2,
+    histdist,
+    landmark,
+    builtfar,
+    residfar,
+    commfar,
+    facilfar,
+    borocode,
+    BBL as bbl,
+    safe_cast(condono as int64) as condono,
+    --remove tract2010
+    xcoord,
+    ycoord,
+    latitude,
+    longitude,
+    zonemap,
+    zmcode,
+    sanborn,
+    safe_cast(taxmap as int64) as taxmap,
+    edesignum,
+    safe_cast(appbbl as int64) as appbbl,
+    safe_cast(appdate as DATE format 'MM/DD/YYYY') as app_date,
+    plutomapid,
+    version,
+    safe_cast(sanitdistrict as int64) as sanitdistrict,
+    safe_cast(healthcenterdistrict as int64) as healthcenterdistrict,
+    safe_cast(firm07_flag as int64) as firm07_flag,
+    safe_cast(pfirm15_flag as int64) as pfirm15_flag,
+    --remove rpaddate
+    --remove dcasdate
+    --remove zoningdate
+    --remove landmkdate
+    --remove basempdate
+    --remove masdate
+    --remove polidate
+    --remove edesignate
+    --remove geom
+    --remove dcpedited
+    --remove notes
+    safe_cast(bct2020 as int64) as bct2020,
+    safe_cast(bctcb2020 as int64) as bctcb2020,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`land_use`
+    )
+    select * from stg_land_use
+    );
+  
+[0m15:24:30.879559 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:31.421500 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:956a65d7-2fa0-46d3-a7b7-b6b967a48061&page=queryresults
+[0m15:24:46.162148 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c37876cb0>]}
+[0m15:24:46.163372 [info ] [Thread-1 (]: 3 of 6 OK created sql table model dbt_nyc_urban_data_stg.land_use .............. [[32mCREATE TABLE (857.7k rows, 477.5 MiB processed)[0m in 15.31s]
+[0m15:24:46.164301 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.land_use
+[0m15:24:46.164921 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:24:46.165657 [info ] [Thread-1 (]: 4 of 6 START sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic ... [RUN]
+[0m15:24:46.166448 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.land_use, now model.nyc_urban_data.nypd_complaints_historic)
+[0m15:24:46.166991 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.nypd_complaints_historic
+[0m15:24:46.170951 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:24:46.171930 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.nypd_complaints_historic
+[0m15:24:46.175585 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:24:46.176748 [debug] [Thread-1 (]: On model.nyc_urban_data.nypd_complaints_historic: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.nypd_complaints_historic"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`nypd_complaints_historic`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_nypd_complaints_historic as (
+  select
+  cmplnt_num,
+  cmplnt_fr_dt,
+  safe_cast(cmplnt_fr_tm as TIME) as cmplnt_fr_tm,
+  cmplnt_to_dt,
+  safe_cast(cmplnt_to_tm as TIME) as cmplnt_to_tm,
+  addr_pct_cd,
+  rpt_dt,
+  ky_cd,
+  ofns_desc,
+  pd_cd,
+  pd_desc,
+  crm_atpt_cptd_cd,
+  law_cat_cd,
+  boro_nm as borough,
+  loc_of_occur_desc,
+  prem_typ_desc,
+  juris_desc,
+  jurisdiction_code,
+  parks_nm,
+  hadevelopt,
+  x_coord_cd,
+  y_coord_cd,
+  case susp_age_group when 'UNKNOWN' then null else susp_age_group end as susp_age_group,
+  susp_race,
+  susp_sex,
+  latitude,
+  longitude,
+  lat_lon,
+  patrol_boro as patrol_borough,
+  station_name,
+  case vic_age_group when 'UNKNOWN' then null else vic_age_group end as vic_age_group,
+  vic_race,
+  vic_sex,
+  --removing computed region fields, unnecessary
+  housing_psa,
+  transit_district,
+  served_lines,
+  _data_source,
+  _load_time
+  from
+    `risyalakehouse`.`nyc_urban_data_raw`.`nypd_complaints_historic`
+    )
+    select * from stg_nypd_complaints_historic
+    );
+  
+[0m15:24:46.177593 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:46.908685 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:1770cfa7-9412-4cf9-a64d-3b8fc80549ce&page=queryresults
+[0m15:24:49.828544 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c3672f450>]}
+[0m15:24:49.829514 [info ] [Thread-1 (]: 4 of 6 OK created sql table model dbt_nyc_urban_data_stg.nypd_complaints_historic  [[32mCREATE TABLE (50.1k rows, 17.9 MiB processed)[0m in 3.66s]
+[0m15:24:49.830292 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:24:49.830826 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.traffic_volume
+[0m15:24:49.831726 [info ] [Thread-1 (]: 5 of 6 START sql table model dbt_nyc_urban_data_stg.traffic_volume ............. [RUN]
+[0m15:24:49.832338 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.nypd_complaints_historic, now model.nyc_urban_data.traffic_volume)
+[0m15:24:49.832786 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.traffic_volume
+[0m15:24:49.838558 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.traffic_volume"
+[0m15:24:49.840645 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.traffic_volume
+[0m15:24:49.847860 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.traffic_volume"
+[0m15:24:49.850922 [debug] [Thread-1 (]: On model.nyc_urban_data.traffic_volume: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.traffic_volume"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`traffic_volume`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_traffic_volume as (
+  select
+    requestid as request_id,
+    boro as borough,
+    yr,
+    m,
+    d,
+    hh,
+    mm,
+    vol,
+    segmentid as segment_id,
+    wktgeom,
+    street,
+    fromst,
+    tost,
+    direction,
+    _data_source,
+    _load_time
+  from
+`risyalakehouse`.`nyc_urban_data_raw`.`traffic_volume`
+    )
+    select * from stg_traffic_volume
+    );
+  
+[0m15:24:49.852648 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:50.550705 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:b038d03b-1ea2-4798-b63e-cbccf302a1c9&page=queryresults
+[0m15:24:54.658796 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c374ba660>]}
+[0m15:24:54.660019 [info ] [Thread-1 (]: 5 of 6 OK created sql table model dbt_nyc_urban_data_stg.traffic_volume ........ [[32mCREATE TABLE (1.8m rows, 314.7 MiB processed)[0m in 4.83s]
+[0m15:24:54.660943 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.traffic_volume
+[0m15:24:54.661543 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.transit_map
+[0m15:24:54.663912 [info ] [Thread-1 (]: 6 of 6 START sql table model dbt_nyc_urban_data_stg.transit_map ................ [RUN]
+[0m15:24:54.665963 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.traffic_volume, now model.nyc_urban_data.transit_map)
+[0m15:24:54.667752 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.transit_map
+[0m15:24:54.676459 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.transit_map"
+[0m15:24:54.678594 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.transit_map
+[0m15:24:54.687654 [debug] [Thread-1 (]: Writing runtime sql for node "model.nyc_urban_data.transit_map"
+[0m15:24:54.690379 [debug] [Thread-1 (]: On model.nyc_urban_data.transit_map: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "model.nyc_urban_data.transit_map"} */
+
+  
+    
+
+    create or replace table `risyalakehouse`.`dbt_nyc_urban_data_stg`.`transit_map`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with stg_transit_map as (
+    select *
+    from `risyalakehouse`.`nyc_urban_data_raw`.`transit_map`
+    )
+    select * from stg_transit_map
+    );
+  
+[0m15:24:54.691984 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:24:55.281990 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:38962276-d1f7-4371-99e4-43154dd29ea0&page=queryresults
+[0m15:24:57.289271 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a5bee57-f846-43f6-ad57-eaaa7da200b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c3671e570>]}
+[0m15:24:57.292214 [info ] [Thread-1 (]: 6 of 6 OK created sql table model dbt_nyc_urban_data_stg.transit_map ........... [[32mCREATE TABLE (448.0 rows, 31.1 KiB processed)[0m in 2.62s]
+[0m15:24:57.294565 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.transit_map
+[0m15:24:57.299135 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:24:57.306304 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:24:57.307860 [debug] [MainThread]: Connection 'model.nyc_urban_data.transit_map' was properly closed.
+[0m15:24:57.309634 [info ] [MainThread]: 
+[0m15:24:57.311311 [info ] [MainThread]: Finished running 6 table models in 0 hours 0 minutes and 34.76 seconds (34.76s).
+[0m15:24:57.316627 [debug] [MainThread]: Command end result
+[0m15:24:57.386835 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:24:57.392330 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:24:57.403647 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m15:24:57.404713 [info ] [MainThread]: 
+[0m15:24:57.405785 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:24:57.406638 [info ] [MainThread]: 
+[0m15:24:57.407561 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+[0m15:24:57.409814 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 38.37602, "process_in_blocks": "0", "process_kernel_time": 0.479422, "process_mem_max_rss": "389664", "process_out_blocks": "2760", "process_user_time": 6.899794}
+[0m15:24:57.411010 [debug] [MainThread]: Command `dbt run` succeeded at 15:24:57.410868 after 38.38 seconds
+[0m15:24:57.411547 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c3671f890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c3671f5f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1c3671f830>]}
+[0m15:24:57.412127 [debug] [MainThread]: Flushing usage events
+[0m15:24:57.666077 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:27:37.146872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff68b2786e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff68aa58f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff68a4efed0>]}
+
+
+============================== 15:27:37.152445 | 0cbede91-d814-4ae4-9228-a797f31b26a4 ==============================
+[0m15:27:37.152445 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:27:37.153171 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'profiles_dir': '/home/yahyak/.dbt', 'debug': 'False', 'no_print': 'None', 'log_cache_events': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'write_json': 'True', 'log_format': 'default', 'cache_selected_only': 'False', 'partial_parse': 'True', 'version_check': 'True', 'fail_fast': 'False', 'target_path': 'None', 'introspect': 'True', 'static_parser': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'indirect_selection': 'eager', 'invocation_command': 'dbt test'}
+[0m15:27:39.837013 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff68b044640>]}
+[0m15:27:39.919510 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff6563f5ae0>]}
+[0m15:27:39.920404 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m15:27:40.064243 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m15:27:40.186724 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m15:27:40.187485 [debug] [MainThread]: Partial parsing: added file: nyc_urban_data://macros/check_row_count_equals.sql
+[0m15:27:40.275824 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.nyc_urban_data.int
+- models.nyc_urban_data.mrt
+[0m15:27:40.291577 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655ffdf50>]}
+[0m15:27:40.397289 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:27:40.399430 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:27:40.428062 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655b3c230>]}
+[0m15:27:40.428755 [info ] [MainThread]: Found 6 models, 6 data tests, 6 sources, 514 macros
+[0m15:27:40.429198 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655cc3850>]}
+[0m15:27:40.431703 [info ] [MainThread]: 
+[0m15:27:40.432206 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:27:40.432612 [info ] [MainThread]: 
+[0m15:27:40.433245 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m15:27:40.438765 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse_dbt_nyc_urban_data_stg'
+[0m15:27:40.439521 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:27:40.799869 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0cbede91-d814-4ae4-9228-a797f31b26a4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655dcedd0>]}
+[0m15:27:40.800743 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:27:40.806698 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:27:40.807661 [info ] [Thread-1 (]: 1 of 6 START test check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_  [RUN]
+[0m15:27:40.808595 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c)
+[0m15:27:40.809441 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:27:40.832663 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c"
+[0m15:27:40.834014 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:27:40.874673 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c"
+[0m15:27:40.875747 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`311_service_requests`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`311_service_requests` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:40.876425 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:41.638454 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:d647c832-1ea9-4eda-a6ae-d20ea62676c5&page=queryresults
+[0m15:27:42.062768 [info ] [Thread-1 (]: 1 of 6 PASS check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_  [[32mPASS[0m in 1.25s]
+[0m15:27:42.063809 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:27:42.064425 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:27:42.065071 [info ] [Thread-1 (]: 2 of 6 START test check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_  [RUN]
+[0m15:27:42.065694 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c, now test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce)
+[0m15:27:42.066247 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:27:42.073197 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce"
+[0m15:27:42.074203 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:27:42.077891 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce"
+[0m15:27:42.079104 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`demographics`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`demographics` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:42.080048 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:42.735465 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:03d2cfb3-74fa-45ec-86cf-9c372fcc8a3e&page=queryresults
+[0m15:27:43.146694 [info ] [Thread-1 (]: 2 of 6 PASS check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_  [[32mPASS[0m in 1.08s]
+[0m15:27:43.147770 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:27:43.148398 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:27:43.148933 [info ] [Thread-1 (]: 3 of 6 START test check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_  [RUN]
+[0m15:27:43.149539 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce, now test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd)
+[0m15:27:43.150092 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:27:43.157272 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd"
+[0m15:27:43.158369 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:27:43.162211 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd"
+[0m15:27:43.163675 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`land_use`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`land_use` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:43.164755 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:44.041642 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:b7b0189e-3e41-4203-9ce4-d2dd24b76c67&page=queryresults
+[0m15:27:44.430109 [info ] [Thread-1 (]: 3 of 6 PASS check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_  [[32mPASS[0m in 1.28s]
+[0m15:27:44.431332 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:27:44.432037 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:27:44.432640 [info ] [Thread-1 (]: 4 of 6 START test check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_  [RUN]
+[0m15:27:44.433382 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd, now test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc)
+[0m15:27:44.433924 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:27:44.440883 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc"
+[0m15:27:44.442028 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:27:44.445760 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc"
+[0m15:27:44.447101 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`nypd_complaints_historic`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`nypd_complaints_historic` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:44.448148 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:45.296792 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:8abea44f-0c7a-439b-b441-d74328108c5c&page=queryresults
+[0m15:27:45.646418 [info ] [Thread-1 (]: 4 of 6 PASS check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_  [[32mPASS[0m in 1.21s]
+[0m15:27:45.647848 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:27:45.648709 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:27:45.649731 [info ] [Thread-1 (]: 5 of 6 START test check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_  [RUN]
+[0m15:27:45.650532 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc, now test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595)
+[0m15:27:45.651290 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:27:45.658508 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595"
+[0m15:27:45.659713 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:27:45.664317 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595"
+[0m15:27:45.666364 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`traffic_volume`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`traffic_volume` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:45.667868 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:46.469940 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:dac54913-0081-446b-96f2-c5650af6ff36&page=queryresults
+[0m15:27:46.860920 [info ] [Thread-1 (]: 5 of 6 PASS check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_  [[32mPASS[0m in 1.21s]
+[0m15:27:46.862024 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:27:46.862683 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:27:46.863389 [info ] [Thread-1 (]: 6 of 6 START test check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_  [RUN]
+[0m15:27:46.864058 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595, now test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942)
+[0m15:27:46.864635 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:27:46.871684 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942"
+[0m15:27:46.872673 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:27:46.876452 [debug] [Thread-1 (]: Writing runtime sql for node "test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942"
+[0m15:27:46.877859 [debug] [Thread-1 (]: On test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "node_id": "test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+        select
+            row_count
+        from (
+            select
+                count(*) AS row_count
+            from `risyalakehouse`.`dbt_nyc_urban_data_stg`.`transit_map`
+        )
+        where row_count <> ( select count(*) from `risyalakehouse`.`nyc_urban_data_raw`.`transit_map` )
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:27:46.878946 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:27:47.463670 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:828efadb-c096-43c3-b3a7-cc711be7ac72&page=queryresults
+[0m15:27:47.824140 [info ] [Thread-1 (]: 6 of 6 PASS check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_  [[32mPASS[0m in 0.96s]
+[0m15:27:47.825351 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:27:47.827540 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:27:47.829747 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:27:47.830378 [debug] [MainThread]: Connection 'test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942' was properly closed.
+[0m15:27:47.831159 [info ] [MainThread]: 
+[0m15:27:47.831903 [info ] [MainThread]: Finished running 6 data tests in 0 hours 0 minutes and 7.40 seconds (7.40s).
+[0m15:27:47.835044 [debug] [MainThread]: Command end result
+[0m15:27:47.877497 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:27:47.880705 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:27:47.891936 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m15:27:47.892563 [info ] [MainThread]: 
+[0m15:27:47.893129 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:27:47.893589 [info ] [MainThread]: 
+[0m15:27:47.894074 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+[0m15:27:47.895434 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 10.820753, "process_in_blocks": "424", "process_kernel_time": 0.409137, "process_mem_max_rss": "390632", "process_out_blocks": "3696", "process_user_time": 6.586394}
+[0m15:27:47.896191 [debug] [MainThread]: Command `dbt test` succeeded at 15:27:47.896049 after 10.82 seconds
+[0m15:27:47.896758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff68a536150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655b1fa10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff655b1e360>]}
+[0m15:27:47.897328 [debug] [MainThread]: Flushing usage events
+[0m15:27:48.098410 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:28:07.957485 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45057646e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4504f44f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45049dfed0>]}
+
+
+============================== 15:28:07.963450 | 00543566-bbe9-48b7-995a-a1da8f11b1f2 ==============================
+[0m15:28:07.963450 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:28:07.964194 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt docs generate', 'empty': 'None', 'debug': 'False', 'no_print': 'None', 'write_json': 'True', 'partial_parse': 'True', 'version_check': 'True', 'static_parser': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'fail_fast': 'False', 'printer_width': '80', 'introspect': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'target_path': 'None', 'profiles_dir': '/home/yahyak/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs'}
+[0m15:28:10.569137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4505530640>]}
+[0m15:28:10.650127 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44d0ad9ae0>]}
+[0m15:28:10.651024 [info ] [MainThread]: Registered adapter: bigquery=1.10.3
+[0m15:28:10.795733 [debug] [MainThread]: checksum: 57e51233fb2305050a86c940b93938a4d3a51a7b95f45f76840a20ffa12695aa, vars: {}, profile: , target: , version: 1.11.0b4
+[0m15:28:10.917307 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:28:10.917846 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:28:10.924680 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.nyc_urban_data.int
+- models.nyc_urban_data.mrt
+[0m15:28:10.970358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44d0a6f250>]}
+[0m15:28:10.988596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44d0320050>]}
+[0m15:28:10.989281 [info ] [MainThread]: Found 6 models, 6 data tests, 6 sources, 514 macros
+[0m15:28:10.989710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44d033c750>]}
+[0m15:28:10.992250 [info ] [MainThread]: 
+[0m15:28:10.992738 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:28:10.993092 [info ] [MainThread]: 
+[0m15:28:10.993665 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m15:28:10.998872 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_risyalakehouse_dbt_nyc_urban_data_stg'
+[0m15:28:10.999764 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:28:11.303393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '00543566-bbe9-48b7-995a-a1da8f11b1f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44d04b72b0>]}
+[0m15:28:11.304304 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:28:11.309847 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.311_service_requests
+[0m15:28:11.310563 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_risyalakehouse_dbt_nyc_urban_data_stg, now model.nyc_urban_data.311_service_requests)
+[0m15:28:11.311109 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.311_service_requests
+[0m15:28:11.323849 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.311_service_requests"
+[0m15:28:11.324735 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.311_service_requests
+[0m15:28:11.325387 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.328071 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.311_service_requests
+[0m15:28:11.328690 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.demographics
+[0m15:28:11.329389 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.311_service_requests, now model.nyc_urban_data.demographics)
+[0m15:28:11.329977 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.demographics
+[0m15:28:11.334709 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.demographics"
+[0m15:28:11.335742 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.demographics
+[0m15:28:11.336348 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.338829 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.demographics
+[0m15:28:11.339465 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.land_use
+[0m15:28:11.340005 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.demographics, now model.nyc_urban_data.land_use)
+[0m15:28:11.340502 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.land_use
+[0m15:28:11.344735 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.land_use"
+[0m15:28:11.345690 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.land_use
+[0m15:28:11.346271 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.348560 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.land_use
+[0m15:28:11.349135 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:28:11.349671 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.land_use, now model.nyc_urban_data.nypd_complaints_historic)
+[0m15:28:11.350159 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.nypd_complaints_historic
+[0m15:28:11.353658 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.nypd_complaints_historic"
+[0m15:28:11.354618 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.nypd_complaints_historic
+[0m15:28:11.355180 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.357489 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.nypd_complaints_historic
+[0m15:28:11.358055 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.traffic_volume
+[0m15:28:11.358621 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.nypd_complaints_historic, now model.nyc_urban_data.traffic_volume)
+[0m15:28:11.359159 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.traffic_volume
+[0m15:28:11.362912 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.traffic_volume"
+[0m15:28:11.363832 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.traffic_volume
+[0m15:28:11.364376 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.366484 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.traffic_volume
+[0m15:28:11.366978 [debug] [Thread-1 (]: Began running node model.nyc_urban_data.transit_map
+[0m15:28:11.367435 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.traffic_volume, now model.nyc_urban_data.transit_map)
+[0m15:28:11.367864 [debug] [Thread-1 (]: Began compiling node model.nyc_urban_data.transit_map
+[0m15:28:11.370640 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_urban_data.transit_map"
+[0m15:28:11.371467 [debug] [Thread-1 (]: Began executing node model.nyc_urban_data.transit_map
+[0m15:28:11.371946 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.373916 [debug] [Thread-1 (]: Finished running node model.nyc_urban_data.transit_map
+[0m15:28:11.374448 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:28:11.374930 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_urban_data.transit_map, now test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c)
+[0m15:28:11.375370 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:28:11.386179 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c"
+[0m15:28:11.386917 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:28:11.387414 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.394693 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c
+[0m15:28:11.395303 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:28:11.395880 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_311_service_requests_source_nyc_urban_data_raw_311_service_requests_.129ebb401c, now test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce)
+[0m15:28:11.396382 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:28:11.401984 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce"
+[0m15:28:11.402691 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:28:11.403183 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.405176 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce
+[0m15:28:11.405663 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:28:11.406173 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_demographics_source_nyc_urban_data_raw_demographics_.64fc2883ce, now test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd)
+[0m15:28:11.406602 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:28:11.411818 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd"
+[0m15:28:11.412492 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:28:11.413013 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.415015 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd
+[0m15:28:11.415503 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:28:11.416010 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_land_use_source_nyc_urban_data_raw_land_use_.fac99826cd, now test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc)
+[0m15:28:11.417141 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:28:11.422636 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc"
+[0m15:28:11.423395 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:28:11.423893 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.425882 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc
+[0m15:28:11.426394 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:28:11.426911 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_nypd_complaints_historic_source_nyc_urban_data_raw_nypd_complaints_historic_.bc632cb8cc, now test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595)
+[0m15:28:11.427403 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:28:11.432624 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595"
+[0m15:28:11.433372 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:28:11.433847 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.435793 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595
+[0m15:28:11.436303 [debug] [Thread-1 (]: Began running node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:28:11.436809 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_urban_data.check_row_count_equals_traffic_volume_source_nyc_urban_data_raw_traffic_volume_.27db285595, now test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942)
+[0m15:28:11.437257 [debug] [Thread-1 (]: Began compiling node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:28:11.443054 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942"
+[0m15:28:11.443732 [debug] [Thread-1 (]: Began executing node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:28:11.444210 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:28:11.446206 [debug] [Thread-1 (]: Finished running node test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942
+[0m15:28:11.447611 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:28:11.448344 [debug] [MainThread]: Connection 'test.nyc_urban_data.check_row_count_equals_transit_map_source_nyc_urban_data_raw_transit_map_.a6241ba942' was properly closed.
+[0m15:28:11.450779 [debug] [MainThread]: Command end result
+[0m15:28:11.565479 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:28:11.567597 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:28:11.575869 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/run_results.json
+[0m15:28:11.579574 [debug] [MainThread]: Acquiring new bigquery connection 'generate_catalog'
+[0m15:28:11.580303 [info ] [MainThread]: Building catalog
+[0m15:28:11.590500 [debug] [ThreadPool]: Acquiring new bigquery connection 'risyalakehouse.information_schema'
+[0m15:28:11.625442 [debug] [ThreadPool]: On risyalakehouse.information_schema: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "connection_name": "risyalakehouse.information_schema"} */
+
+    with
+                table_shards_stage as (
+    select
+        tables.project_id as table_catalog,
+        tables.dataset_id as table_schema,
+        coalesce(REGEXP_EXTRACT(tables.table_id, '^(.+)[0-9]{8}$'), tables.table_id) as table_name,
+        tables.table_id as shard_name,
+        REGEXP_EXTRACT(tables.table_id, '^.+([0-9]{8})$') as shard_index,
+        REGEXP_CONTAINS(tables.table_id, '^.+[0-9]{8}$') and tables.type = 1 as is_date_shard,
+        case
+            when materialized_views.table_name is not null then 'materialized view'
+            when tables.type = 1 then 'table'
+            when tables.type = 2 then 'view'
+            else 'external'
+        end as table_type,
+        tables.type = 1 as is_table,
+        JSON_VALUE(table_description.option_value) as table_comment,
+        tables.size_bytes,
+        tables.row_count
+    from `risyalakehouse`.`dbt_nyc_urban_data_stg`.__TABLES__ tables
+    left join `risyalakehouse`.`dbt_nyc_urban_data_stg`.INFORMATION_SCHEMA.MATERIALIZED_VIEWS materialized_views
+        on materialized_views.table_catalog = tables.project_id
+        and materialized_views.table_schema = tables.dataset_id
+        and materialized_views.table_name = tables.table_id
+    left join `risyalakehouse`.`dbt_nyc_urban_data_stg`.INFORMATION_SCHEMA.TABLE_OPTIONS table_description
+        on table_description.table_catalog = tables.project_id
+        and table_description.table_schema = tables.dataset_id
+        and table_description.table_name = tables.table_id
+        and table_description.option_name = 'description'
+),
+                table_shards as (
+                    select * from table_shards_stage
+                    where ((
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('demographics')
+                            ) or (
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('land_use')
+                            ) or (
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('311_service_requests')
+                            ) or (
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('nypd_complaints_historic')
+                            ) or (
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('traffic_volume')
+                            ) or (
+                                upper(table_schema) = upper('dbt_nyc_urban_data_stg')
+                            and upper(table_name) = upper('transit_map')
+                            ))
+                ),
+                tables as (
+    select distinct
+        table_catalog,
+        table_schema,
+        table_name,
+        is_date_shard,
+        table_type,
+        is_table,
+        table_comment
+    from table_shards
+),
+                table_stats as (
+    select
+        table_catalog,
+        table_schema,
+        table_name,
+        max(shard_name) as latest_shard_name,
+        min(shard_index) as shard_min,
+        max(shard_index) as shard_max,
+        count(shard_index) as shard_count,
+        sum(size_bytes) as size_bytes,
+        sum(row_count) as row_count
+    from table_shards
+    group by 1, 2, 3
+),
+
+                columns as (
+    select
+        columns.table_catalog,
+        columns.table_schema,
+        columns.table_name as shard_name,
+        coalesce(paths.field_path, '<unknown>') as column_name,
+        -- invent a row number to account for nested fields
+        -- BQ does not treat these nested properties as independent fields
+        row_number() over (
+            partition by
+                columns.table_catalog,
+                columns.table_schema,
+                columns.table_name
+            order by
+                columns.ordinal_position,
+                paths.field_path
+        ) as column_index,
+        coalesce(paths.data_type, '<unknown>') as column_type,
+        paths.description as column_comment,
+        case when columns.is_partitioning_column = 'YES' then 1 else 0 end as is_partitioning_column,
+        case when columns.is_partitioning_column = 'YES' then paths.field_path end as partition_column,
+        case when columns.clustering_ordinal_position is not null then 1 else 0 end as is_clustering_column,
+        case when columns.clustering_ordinal_position is not null then paths.field_path end as cluster_column,
+        columns.clustering_ordinal_position
+    from `risyalakehouse`.`dbt_nyc_urban_data_stg`.INFORMATION_SCHEMA.COLUMNS columns
+    join `risyalakehouse`.`dbt_nyc_urban_data_stg`.INFORMATION_SCHEMA.COLUMN_FIELD_PATHS paths
+        on paths.table_catalog = columns.table_catalog
+        and paths.table_schema = columns.table_schema
+        and paths.table_name = columns.table_name
+        and paths.column_name = columns.column_name
+    where columns.ordinal_position is not null
+),
+                column_stats as (
+    select
+        table_catalog,
+        table_schema,
+        shard_name,
+        max(is_partitioning_column) = 1 as is_partitioned,
+        max(partition_column) as partition_column,
+        max(is_clustering_column) = 1 as is_clustered,
+        array_to_string(
+            array_agg(
+                cluster_column ignore nulls
+                order by clustering_ordinal_position
+            ), ', '
+        ) as clustering_columns
+    from columns
+    group by 1, 2, 3
+)
+
+            
+    select
+        tables.table_catalog as table_database,
+        tables.table_schema,
+        case
+            when tables.is_date_shard then concat(tables.table_name, '*')
+            else tables.table_name
+        end as table_name,
+        tables.table_type,
+        tables.table_comment,
+        -- coalesce column metadata fields to ensure they are non-null for catalog generation
+        -- external table columns are not present in COLUMN_FIELD_PATHS
+        coalesce(columns.column_name, '<unknown>') as column_name,
+        coalesce(columns.column_index, 1) as column_index,
+        coalesce(columns.column_type, '<unknown>') as column_type,
+        coalesce(columns.column_comment, '') as column_comment,
+
+        'Shard count' as `stats__date_shards__label`,
+        table_stats.shard_count as `stats__date_shards__value`,
+        'The number of date shards in this table' as `stats__date_shards__description`,
+        tables.is_date_shard as `stats__date_shards__include`,
+
+        'Shard (min)' as `stats__date_shard_min__label`,
+        table_stats.shard_min as `stats__date_shard_min__value`,
+        'The first date shard in this table' as `stats__date_shard_min__description`,
+        tables.is_date_shard as `stats__date_shard_min__include`,
+
+        'Shard (max)' as `stats__date_shard_max__label`,
+        table_stats.shard_max as `stats__date_shard_max__value`,
+        'The last date shard in this table' as `stats__date_shard_max__description`,
+        tables.is_date_shard as `stats__date_shard_max__include`,
+
+        '# Rows' as `stats__num_rows__label`,
+        table_stats.row_count as `stats__num_rows__value`,
+        'Approximate count of rows in this table' as `stats__num_rows__description`,
+        tables.is_table as `stats__num_rows__include`,
+
+        'Approximate Size' as `stats__num_bytes__label`,
+        table_stats.size_bytes as `stats__num_bytes__value`,
+        'Approximate size of table as reported by BigQuery' as `stats__num_bytes__description`,
+        tables.is_table as `stats__num_bytes__include`,
+
+        'Partitioned By' as `stats__partitioning_type__label`,
+        column_stats.partition_column as `stats__partitioning_type__value`,
+        'The partitioning column for this table' as `stats__partitioning_type__description`,
+        column_stats.is_partitioned as `stats__partitioning_type__include`,
+
+        'Clustered By' as `stats__clustering_fields__label`,
+        column_stats.clustering_columns as `stats__clustering_fields__value`,
+        'The clustering columns for this table' as `stats__clustering_fields__description`,
+        column_stats.is_clustered as `stats__clustering_fields__include`
+
+    from tables
+    join table_stats
+        on table_stats.table_catalog = tables.table_catalog
+        and table_stats.table_schema = tables.table_schema
+        and table_stats.table_name = tables.table_name
+    left join column_stats
+        on column_stats.table_catalog = tables.table_catalog
+        and column_stats.table_schema = tables.table_schema
+        and column_stats.shard_name = table_stats.latest_shard_name
+    left join columns
+        on columns.table_catalog = tables.table_catalog
+        and columns.table_schema = tables.table_schema
+        and columns.shard_name = table_stats.latest_shard_name
+
+  
+[0m15:28:11.626763 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:28:12.075797 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:18b84d15-9644-47a7-b60a-e064beedb71d&page=queryresults
+[0m15:28:13.556927 [debug] [ThreadPool]: On risyalakehouse.information_schema: /* {"app": "dbt", "dbt_version": "1.11.0b4", "profile_name": "nyc_urban_data", "target_name": "dev", "connection_name": "risyalakehouse.information_schema"} */
+
+    with
+                table_shards_stage as (
+    select
+        tables.project_id as table_catalog,
+        tables.dataset_id as table_schema,
+        coalesce(REGEXP_EXTRACT(tables.table_id, '^(.+)[0-9]{8}$'), tables.table_id) as table_name,
+        tables.table_id as shard_name,
+        REGEXP_EXTRACT(tables.table_id, '^.+([0-9]{8})$') as shard_index,
+        REGEXP_CONTAINS(tables.table_id, '^.+[0-9]{8}$') and tables.type = 1 as is_date_shard,
+        case
+            when materialized_views.table_name is not null then 'materialized view'
+            when tables.type = 1 then 'table'
+            when tables.type = 2 then 'view'
+            else 'external'
+        end as table_type,
+        tables.type = 1 as is_table,
+        JSON_VALUE(table_description.option_value) as table_comment,
+        tables.size_bytes,
+        tables.row_count
+    from `risyalakehouse`.`nyc_urban_data_raw`.__TABLES__ tables
+    left join `risyalakehouse`.`nyc_urban_data_raw`.INFORMATION_SCHEMA.MATERIALIZED_VIEWS materialized_views
+        on materialized_views.table_catalog = tables.project_id
+        and materialized_views.table_schema = tables.dataset_id
+        and materialized_views.table_name = tables.table_id
+    left join `risyalakehouse`.`nyc_urban_data_raw`.INFORMATION_SCHEMA.TABLE_OPTIONS table_description
+        on table_description.table_catalog = tables.project_id
+        and table_description.table_schema = tables.dataset_id
+        and table_description.table_name = tables.table_id
+        and table_description.option_name = 'description'
+),
+                table_shards as (
+                    select * from table_shards_stage
+                    where ((
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('land_use')
+                            ) or (
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('311_service_requests')
+                            ) or (
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('demographics')
+                            ) or (
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('traffic_volume')
+                            ) or (
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('nypd_complaints_historic')
+                            ) or (
+                                upper(table_schema) = upper('nyc_urban_data_raw')
+                            and upper(table_name) = upper('transit_map')
+                            ))
+                ),
+                tables as (
+    select distinct
+        table_catalog,
+        table_schema,
+        table_name,
+        is_date_shard,
+        table_type,
+        is_table,
+        table_comment
+    from table_shards
+),
+                table_stats as (
+    select
+        table_catalog,
+        table_schema,
+        table_name,
+        max(shard_name) as latest_shard_name,
+        min(shard_index) as shard_min,
+        max(shard_index) as shard_max,
+        count(shard_index) as shard_count,
+        sum(size_bytes) as size_bytes,
+        sum(row_count) as row_count
+    from table_shards
+    group by 1, 2, 3
+),
+
+                columns as (
+    select
+        columns.table_catalog,
+        columns.table_schema,
+        columns.table_name as shard_name,
+        coalesce(paths.field_path, '<unknown>') as column_name,
+        -- invent a row number to account for nested fields
+        -- BQ does not treat these nested properties as independent fields
+        row_number() over (
+            partition by
+                columns.table_catalog,
+                columns.table_schema,
+                columns.table_name
+            order by
+                columns.ordinal_position,
+                paths.field_path
+        ) as column_index,
+        coalesce(paths.data_type, '<unknown>') as column_type,
+        paths.description as column_comment,
+        case when columns.is_partitioning_column = 'YES' then 1 else 0 end as is_partitioning_column,
+        case when columns.is_partitioning_column = 'YES' then paths.field_path end as partition_column,
+        case when columns.clustering_ordinal_position is not null then 1 else 0 end as is_clustering_column,
+        case when columns.clustering_ordinal_position is not null then paths.field_path end as cluster_column,
+        columns.clustering_ordinal_position
+    from `risyalakehouse`.`nyc_urban_data_raw`.INFORMATION_SCHEMA.COLUMNS columns
+    join `risyalakehouse`.`nyc_urban_data_raw`.INFORMATION_SCHEMA.COLUMN_FIELD_PATHS paths
+        on paths.table_catalog = columns.table_catalog
+        and paths.table_schema = columns.table_schema
+        and paths.table_name = columns.table_name
+        and paths.column_name = columns.column_name
+    where columns.ordinal_position is not null
+),
+                column_stats as (
+    select
+        table_catalog,
+        table_schema,
+        shard_name,
+        max(is_partitioning_column) = 1 as is_partitioned,
+        max(partition_column) as partition_column,
+        max(is_clustering_column) = 1 as is_clustered,
+        array_to_string(
+            array_agg(
+                cluster_column ignore nulls
+                order by clustering_ordinal_position
+            ), ', '
+        ) as clustering_columns
+    from columns
+    group by 1, 2, 3
+)
+
+            
+    select
+        tables.table_catalog as table_database,
+        tables.table_schema,
+        case
+            when tables.is_date_shard then concat(tables.table_name, '*')
+            else tables.table_name
+        end as table_name,
+        tables.table_type,
+        tables.table_comment,
+        -- coalesce column metadata fields to ensure they are non-null for catalog generation
+        -- external table columns are not present in COLUMN_FIELD_PATHS
+        coalesce(columns.column_name, '<unknown>') as column_name,
+        coalesce(columns.column_index, 1) as column_index,
+        coalesce(columns.column_type, '<unknown>') as column_type,
+        coalesce(columns.column_comment, '') as column_comment,
+
+        'Shard count' as `stats__date_shards__label`,
+        table_stats.shard_count as `stats__date_shards__value`,
+        'The number of date shards in this table' as `stats__date_shards__description`,
+        tables.is_date_shard as `stats__date_shards__include`,
+
+        'Shard (min)' as `stats__date_shard_min__label`,
+        table_stats.shard_min as `stats__date_shard_min__value`,
+        'The first date shard in this table' as `stats__date_shard_min__description`,
+        tables.is_date_shard as `stats__date_shard_min__include`,
+
+        'Shard (max)' as `stats__date_shard_max__label`,
+        table_stats.shard_max as `stats__date_shard_max__value`,
+        'The last date shard in this table' as `stats__date_shard_max__description`,
+        tables.is_date_shard as `stats__date_shard_max__include`,
+
+        '# Rows' as `stats__num_rows__label`,
+        table_stats.row_count as `stats__num_rows__value`,
+        'Approximate count of rows in this table' as `stats__num_rows__description`,
+        tables.is_table as `stats__num_rows__include`,
+
+        'Approximate Size' as `stats__num_bytes__label`,
+        table_stats.size_bytes as `stats__num_bytes__value`,
+        'Approximate size of table as reported by BigQuery' as `stats__num_bytes__description`,
+        tables.is_table as `stats__num_bytes__include`,
+
+        'Partitioned By' as `stats__partitioning_type__label`,
+        column_stats.partition_column as `stats__partitioning_type__value`,
+        'The partitioning column for this table' as `stats__partitioning_type__description`,
+        column_stats.is_partitioned as `stats__partitioning_type__include`,
+
+        'Clustered By' as `stats__clustering_fields__label`,
+        column_stats.clustering_columns as `stats__clustering_fields__value`,
+        'The clustering columns for this table' as `stats__clustering_fields__description`,
+        column_stats.is_clustered as `stats__clustering_fields__include`
+
+    from tables
+    join table_stats
+        on table_stats.table_catalog = tables.table_catalog
+        and table_stats.table_schema = tables.table_schema
+        and table_stats.table_name = tables.table_name
+    left join column_stats
+        on column_stats.table_catalog = tables.table_catalog
+        and column_stats.table_schema = tables.table_schema
+        and column_stats.shard_name = table_stats.latest_shard_name
+    left join columns
+        on columns.table_catalog = tables.table_catalog
+        and columns.table_schema = tables.table_schema
+        and columns.shard_name = table_stats.latest_shard_name
+
+  
+[0m15:28:13.558011 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:28:13.934064 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=risyalakehouse&j=bq:us-central1:1a711947-90bf-45d5-b179-963c00a1f39c&page=queryresults
+[0m15:28:15.723256 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:28:15.757398 [debug] [MainThread]: Wrote artifact CatalogArtifact to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/catalog.json
+[0m15:28:15.781973 [debug] [MainThread]: Wrote artifact WritableManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/manifest.json
+[0m15:28:15.783928 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/semantic_manifest.json
+[0m15:28:15.784404 [info ] [MainThread]: Catalog written to /home/yahyak/Documents/projects/dbt/nyc_urban_data/target/catalog.json
+[0m15:28:15.786787 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 7.901415, "process_in_blocks": "1096", "process_kernel_time": 0.389891, "process_mem_max_rss": "396368", "process_out_blocks": "6232", "process_user_time": 6.679847}
+[0m15:28:15.787555 [debug] [MainThread]: Command `dbt docs generate` succeeded at 15:28:15.787375 after 7.90 seconds
+[0m15:28:15.788008 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m15:28:15.788400 [debug] [MainThread]: Connection 'risyalakehouse.information_schema' was properly closed.
+[0m15:28:15.788820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4504c0e210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ce0ed860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44ce0ed910>]}
+[0m15:28:15.789277 [debug] [MainThread]: Flushing usage events
+[0m15:28:16.029417 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:28:38.351430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f27eb5646e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f27ead48f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f27ea7dfed0>]}
+
+
+============================== 15:28:38.359660 | d2a8bd76-ea3c-4d54-8b22-9d23416903fb ==============================
+[0m15:28:38.359660 [info ] [MainThread]: Running with dbt=1.11.0-b4
+[0m15:28:38.360331 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt docs serve --port 8181', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'use_colors': 'True', 'no_print': 'None', 'profiles_dir': '/home/yahyak/.dbt', 'log_path': '/home/yahyak/Documents/projects/dbt/nyc_urban_data/logs', 'quiet': 'False', 'indirect_selection': 'eager', 'debug': 'False', 'log_format': 'default', 'printer_width': '80', 'warn_error': 'None', 'partial_parse': 'True', 'empty': 'None', 'target_path': 'None', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'write_json': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'introspect': 'True', 'fail_fast': 'False'}
+[0m15:28:41.013811 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd2a8bd76-ea3c-4d54-8b22-9d23416903fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f27eb334640>]}
+[0m15:28:41.094632 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd2a8bd76-ea3c-4d54-8b22-9d23416903fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f27b67ddae0>]}

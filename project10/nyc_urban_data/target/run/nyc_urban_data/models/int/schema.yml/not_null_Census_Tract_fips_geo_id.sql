@@ -1,0 +1,24 @@
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select fips_geo_id
+from `risyalakehouse`.`dbt_nyc_urban_data_int`.`Census_Tract`
+where fips_geo_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test

@@ -1,0 +1,45 @@
+version: 2
+
+sources:
+  - name: nyc_urban_data_raw
+    database: risyalakehouse
+    schema: nyc_urban_data_raw
+    tables:
+      - name: 311_service_requests
+      - name: demographics
+      - name: land_use
+      - name: nypd_complaints_historic
+      - name: traffic_volume
+      - name: transit_map
+
+models:
+  - name: 311_service_requests
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', '311_service_requests')
+  - name: demographics
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', 'demographics')
+  - name: land_use
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', 'land_use')
+  - name: nypd_complaints_historic
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', 'nypd_complaints_historic')
+  - name: traffic_volume
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', 'traffic_volume')
+  - name: transit_map
+    tests:
+      - check_row_count_equals:
+          arguments:
+            raw_table: source('nyc_urban_data_raw', 'transit_map')

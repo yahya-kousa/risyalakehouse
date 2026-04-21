@@ -1,0 +1,25 @@
+
+    
+    
+
+with child as (
+    select borough_code as from_field
+    from `risyalakehouse`.`dbt_nyc_urban_data_int`.`Community_District`
+    where borough_code is not null
+),
+
+parent as (
+    select borough_code as to_field
+    from `risyalakehouse`.`dbt_nyc_urban_data_int`.`Borough`
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
